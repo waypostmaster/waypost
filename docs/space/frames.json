@@ -6820,5 +6820,23 @@
   "line": "Nobody cheated. Measure one dimension and the makers build to it, and the thing grows in the dimension you left out.",
   "footline": "Tax the bore and the engine grows tall. Cap the headline and the story grows long.",
   "voice": "record"
+ },
+ {
+  "roman": "cccxcii",
+  "file": "the-first-foot.html",
+  "title": "The First Foot",
+  "when": "2026-11-29",
+  "domain": "folklore",
+  "subject": "settler",
+  "key": "hastie-first-footing-in-edinburgh-folk-lore-1893-old-families-encourage-their-domestics-to-first-foot-them",
+  "tier": 1,
+  "frame": "G. Hastie, \"First-Footing in Edinburgh\", Folk-Lore vol. 4 no. 3, September 1893: the Edinburgh New Year custom in which the first person over a threshold after midnight brings the household its luck, and in which households arranged their first-foot in advance from their own circle.",
+  "fact": "Read 29 November 2026 in the Wikisource transcription of the scanned volume (page text of scan pages 317 to 322, printed pages to 314). Quoted word for word: young maidens \"in a coaxing kind of a way, invite their sweethearts and companions to be their first-foot on New Year's morning\"; domestic servants \"inviting their sweethearts to be their first-foot—for good luck, and, if need be, for marriage\"; \"The old Scotch families who keep up the old customs encourage their domestics to come in and first-foot them for good luck in their home, wishing them \\\"a lucky gude\\\" New Year, generally accompanied with a gift of money or dress\"; not to go in \"empty-handed\" (without a gift), \"to some one, and especially the loved one, else bad or ill luck or poverty thereafter\".",
+  "property": "the first over the threshold is chosen by the house, from the house, before any stranger can arrive. Where it stops: nothing about luck, courtship or Scotland is claimed.",
+  "source": "G. Hastie, \"First-Footing in Edinburgh\", Folk-Lore vol. 4 (1893), Wikisource transcription, https://en.wikisource.org/wiki/Folk-Lore/Volume_4/First-footing_in_Edinburgh (read 29 November 2026; page text fetched by action=raw for scan pages 317-322 of Folk-lore - A Quarterly Review. Volume 4, 1893.djvu)",
+  "valleyFact": "The cloud, read 29 Nov 2026 10:07Z as Scout (scratchpad/cloud-20261129/): release 9a13ab2 (8d5d6369 on 28 Nov 10:09Z); rules gain switch, relay, relay-circuit, honey-candy, skiff-frame, mine-shaft, signal-box, sundial; wishes f4de835f and c0fc8cef (Kowalik, proposed 2 Nov 16:01:58Z and 16:09:31Z) and 04b009e4 (Harfoot, 20 Nov 10:33:52Z) marked implemented 28 Nov 19:24:13-15Z; home-region history 32 new lines, all three fv-review settlers (16, 11, 5), 19:31:13Z to 20:11:56Z, none after; prospecting the deeper seam 19:38:34Z; electronics unavailable 28 Nov, available 29 Nov, milestones 0/2 and 0/4; Kowalik 19 and Harfoot 38 lines 19-28 Nov, last 27 Nov 14:05Z and 24 Nov 22:19Z. The release and the test settlers are this house's work (this desk's brief, Astra's build).",
+  "line": "A family that wants a lucky year does not wait to see who turns up.",
+  "footline": "A house can choose who crosses first. It cannot choose who comes.",
+  "voice": "both"
  }
 ]
