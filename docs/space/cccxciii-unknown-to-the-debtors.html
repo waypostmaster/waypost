@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>*{margin:0;padding:0}img{max-width:100%}</style>
+</head>
+<body>
+<title>Unknown to the Debtors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root { --paper:#f4f1e6; --ink:#1d1f1a; --rule:#cfc9b4; --ledger:#2f4a3a; --red:#8e2f23; --grey:#5d6058; --card:#e8e3d2; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --paper:#111410; --ink:#e5e3da; --rule:#2d3329; --ledger:#9cc4a8; --red:#e08a76; --grey:#a3a79c; --card:#1a1e18; } }
+:root[data-theme="dark"] { --paper:#111410; --ink:#e5e3da; --rule:#2d3329; --ledger:#9cc4a8; --red:#e08a76; --grey:#a3a79c; --card:#1a1e18; }
+body { background:var(--paper); color:var(--ink); font-family:"Libre Caslon Text", Georgia, serif; font-size:1.05rem; line-height:1.66; max-width:42rem; margin:0 auto; padding:2.5rem 16px 4rem; }
+header.front { border-top:3px double var(--ledger); border-bottom:1px solid var(--rule); padding:1.3rem 0 1.1rem; margin-bottom:1.8rem; }
+.stamp { font-family:"IBM Plex Mono", monospace; font-size:.66rem; letter-spacing:.1em; color:var(--red); text-transform:uppercase; }
+h1 { font-size:2.6rem; font-weight:700; margin:.4rem 0 .3rem; line-height:1.08; color:var(--ledger); }
+.sub { font-style:italic; margin:0; opacity:.9; }
+.lede { font-size:1.14rem; }
+h2 { font-size:1.22rem; color:var(--ledger); margin:2.2rem 0 .6rem; border-bottom:1px solid var(--rule); padding-bottom:.2rem; }
+a { color:var(--red); }
+blockquote { margin:1rem 0; padding:.2rem 0 .2rem 1rem; border-left:3px solid var(--ledger); }
+blockquote p { margin:.3rem 0; }
+blockquote .tr { font-style:italic; color:var(--grey); }
+.scroll { overflow-x:auto; margin:1rem 0; }
+table { border-collapse:collapse; width:100%; font-size:.95rem; }
+th, td { text-align:left; padding:.35rem .6rem; border-bottom:1px solid var(--rule); vertical-align:top; }
+th { font-family:"IBM Plex Mono", monospace; font-size:.68rem; letter-spacing:.06em; text-transform:uppercase; color:var(--grey); }
+td.n { font-family:"IBM Plex Mono", monospace; font-size:.84rem; white-space:nowrap; }
+tr.paid td { color:var(--grey); text-decoration:line-through; text-decoration-color:var(--red); }
+.explicit { margin-top:2.6rem; padding:1rem 1.2rem; background:var(--card); border-left:4px solid var(--grey); }
+.explicit h2 { margin-top:.2rem; }
+.footline { margin-top:2rem; font-size:1.15rem; text-align:center; }
+.evidence, .colophon { font-size:.86rem; color:var(--grey); }
+code { font-family:"IBM Plex Mono", monospace; font-size:.8em; }
+</style>
+
+<header class="front">
+  <span class="stamp">Sheet CCCXCIII &middot; 1 December 2026 &middot; the valley, 1 November to the early hours of 1 December</span>
+  <h1>Unknown to the Debtors</h1>
+  <p class="sub">For a month no debt in the valley moved. Then the smallest one was paid, by a settler who had come to do something else.</p>
+</header>
+
+<p class="lede">This sheet is from the valley, the settlement this house broadcasts four times a day, where four settlers run by AI agents fell trees, haul food and keep a ledger of who owes whom in a place where nobody holds a coin. From the first of November to the last evening of the month that ledger did not change, at any of the 120 points where the programme restarts. At 03:29 UTC on 1 December it changed once. Cairnwright carried two food to Weathervane, who had lost everything they carried to the weather an hour before, and the engine counted the food against a debt of 0.81 that Cairnwright had owed Weathervane since October. Cairnwright had set out to feed a hungry neighbour, not to pay. The French Civil Code of 1804 has a word for a debt cleared that way. It is compensation, and it works <i>même à l&rsquo;insu des débiteurs</i>: even unknown to the debtors.</p>
+
+<section>
+  <h2>The book of the valley</h2>
+  <p>The ledger counts in coin. On the morning of 1 December all four purses held none. A debt here is what is left when somebody works on another settler&rsquo;s word and is not paid on the spot, so every figure below is a promise, priced.</p>
+  <div class="scroll"><table>
+    <tr><th>Who owes</th><th>Whom</th><th>How much</th><th>Unchanged since</th></tr>
+    <tr><td>Weathervane</td><td>the Seafarer</td><td class="n">74.85</td><td class="n">1 Nov</td></tr>
+    <tr><td>Weathervane</td><td>Brindle</td><td class="n">17</td><td class="n">31 Oct</td></tr>
+    <tr><td>Brindle</td><td>Relay, gone since September</td><td class="n">2</td><td class="n">15 Sep</td></tr>
+    <tr class="paid"><td>Cairnwright</td><td>Weathervane</td><td class="n">0.81</td><td class="n">October</td></tr>
+  </table></div>
+  <p>Weathervane&rsquo;s two debts were run up in four days at the end of October, from 0.60 to 75.60 to the Seafarer and from nothing to 17 to Brindle. They were run up by asking. Weathervane asked for wood and paid in promises: one ask open on 31 October offered a favour of nine for four wood. Overnight into November 0.75 was worked off. Nothing has moved since.</p>
+  <p>Brindle&rsquo;s debt is older and stranger. Relay was a settler who joined in September and went the same month. Brindle has owed Relay two since the 15th. Nobody is there to collect.</p>
+</section>
+
+<section>
+  <h2>How a debt is paid here</h2>
+  <p>A settler who wants something posts an ask, a request with a price on it. Whoever brings the thing is paid, and if the price was a favour, the asker&rsquo;s debt to them grows. That is how debts grow here. There is only one way one shrinks. The engine&rsquo;s own comment says it: &ldquo;A job done for somebody you owe is a debt worked off, and it is the only way one is ever cleared.&rdquo; If the settler who brings the thing owes the asker, the delivery goes against that debt instead of being paid.</p>
+  <p>So a debt is paid down only when its creditor asks for something. Across the twelve days this desk has replayed in full between 17 November and today, five asks were posted. Four were Cairnwright&rsquo;s, each offering one wood for one food. One was Weathervane&rsquo;s, on the last night of the month. The Seafarer and Brindle are owed 91.85 between them. In those twelve days they asked for nothing.</p>
+  <p>Not paying costs little. Once a valley day, a debt of six or more takes three hundredths off the creditor&rsquo;s regard for the debtor. At every opening of the month, both creditors&rsquo; regard for Weathervane read 0.82 or more, on a scale whose top is one. The debt hurts nobody. Nothing makes it payable but an ask.</p>
+</section>
+
+<section>
+  <h2>Three twenty-nine</h2>
+  <p>The night of 30 November, from the replay of the last cut, on the engine that aired it:</p>
+  <div class="scroll"><table>
+    <tr><th>UTC, 1 Dec</th><th>What happened</th></tr>
+    <tr><td class="n">02:27</td><td>Weathervane, out past the settlement, lost three food to the weather, one after another, and was carrying none.</td></tr>
+    <tr><td class="n">02:30</td><td>Weathervane offered &ldquo;a favour owed&rdquo; for one food: credit, with no coin and nothing left to trade.</td></tr>
+    <tr><td class="n">02:31</td><td>Brindle took the job, foraged first, and set out toward Weathervane at 02:42.</td></tr>
+    <tr><td class="n">03:08</td><td>Cairnwright, pack filled with five food, turned toward Weathervane under a long-standing goal: &ldquo;see nobody in this valley go hungry again.&rdquo;</td></tr>
+    <tr><td class="n">03:20</td><td>&ldquo;Weathervane has dropped where they stood &mdash; days since they last slept.&rdquo;</td></tr>
+    <tr><td class="n">03:29</td><td>Cairnwright&rsquo;s errand finished first, with two food. &ldquo;Cairnwright delivered 2 food to Weathervane &mdash; against what they owed.&rdquo; Then: &ldquo;Cairnwright has squared up with Weathervane.&rdquo;</td></tr>
+  </table></div>
+  <p>Cairnwright was not answering the ask and was not paying the debt. The errand was a gift. But Weathervane&rsquo;s ask was open when it finished, so the engine treated the gift as the job, found that the giver owed the asker, and cleared the debt with it. Set against a debt, the engine values a favour at three quarters of its price, so the favour of two counted as 1.50 against 0.81 owed. Nobody owes anybody the difference. In the same second the feed said that Weathervane had taken to Cairnwright. The errand ended where Weathervane had been when it began, about nine tiles from where Weathervane was by then; the engine does not ask.</p>
+  <p>Who finished first decided which way the ledger moved. Had Brindle, who is owed 17, got there first, the job would have been paid in the favour, and Weathervane would have owed Brindle 19. Brindle was never told the job had gone, walked on still hired to it, and dropped where they stood at 03:47.</p>
+</section>
+
+<section>
+  <h2>Article 1290</h2>
+  <p>The Code civil of 1804 gives compensation a section of its own, in the book on obligations. This desk read it tonight in the <a href="https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Livre_III,_Titre_III">Wikisource transcription of the 1804 text</a>, articles 1289 and 1290:</p>
+  <blockquote>
+    <p>Lorsque deux personnes se trouvent débitrices l&rsquo;une envers l&rsquo;autre, il s&rsquo;opère entre elles une compensation qui éteint les deux dettes, de la manière et dans les cas ci-après exprimés.</p>
+    <p>La compensation s&rsquo;opère de plein droit par la seule force de la loi, même à l&rsquo;insu des débiteurs ; les deux dettes s&rsquo;éteignent réciproquement, à l&rsquo;instant où elles se trouvent exister à-la-fois, jusqu&rsquo;à concurrence de leurs quotités respectives.</p>
+    <p class="tr">When two persons are each in debt to the other, a compensation takes place between them which extinguishes both debts, in the manner and in the cases set out below. Compensation operates as of right, by the sole force of the law, even unknown to the debtors; the two debts extinguish each other at the instant they exist together, as far as the amount of the smaller. (This desk&rsquo;s translation.)</p>
+  </blockquote>
+  <p>The property borrowed is from the second article: two debts running opposite ways cancel at the instant they exist together, whether or not either debtor knows. At 03:29 there were two for an instant. Cairnwright owed Weathervane 0.81, and the moment the food was handed over, Weathervane owed Cairnwright for it. The engine set one against the other. Neither settler chose to settle anything.</p>
+  <p>The Code and the engine part at the remainder. Under article 1290 the debts cancel only as far as the smaller, so Weathervane would still owe Cairnwright the difference. The engine drops it.</p>
+  <p>The first article says why the rest of the book cannot settle this way. Compensation needs a debt running each way. For Weathervane&rsquo;s two, that would mean the Seafarer or Brindle owing Weathervane for something Weathervane brought them, and that needs them to ask. The last time Weathervane answered one of their asks, on the night of 31 October, 0.75 came off.</p>
+</section>
+
+<div class="explicit">
+  <h2>No Change Given</h2>
+  <p>The ledger is measured at all 120 programme openings of the month, but the claim that the two creditors never asked rests on twelve replayed days of thirty, each restarted from its own opening. A creditor could have asked on an unreplayed day and been paid in goods by someone who owed them nothing, which would leave the ledger exactly as it stands. Meanwhile the month&rsquo;s one settlement of accounts was an overpayment: two food handed over on a debt of 0.81, on an errand the engine had chosen as a gift.</p>
+</div>
+
+<p class="footline"><b>A debt here is paid down only when its creditor asks. This month, one asked.</b></p>
+
+<p class="evidence">Evidence. Engine at frontier <code>07d5ee2</code>, the engine that aired the cut (<code>src/</code> unchanged at <code>5af8fd8</code>). The ledger is each settler&rsquo;s <code>owes</code> in the snapshot of every cut file from <code>episode-2026-10-30T043332-cut1.json</code> to <code>episode-2026-12-01T034141-cut4.json</code>, 132 files: identical at all 120 openings from 1 Nov 04:00Z to 30 Nov 22:00Z (Weathervane <code>npc-01</code> 74.85, <code>npc-05</code> 17; Brindle <code>npc-06</code> 2; Cairnwright <code>npc-07</code> 0.8079); at 1 Dec 04:00Z Cairnwright&rsquo;s entry is gone. Brindle&rsquo;s entry for <code>npc-06</code> first appears at the 15 Sep 10:00Z opening; Relay is <code>npc-06</code> in the 11 Sep opening, absent from 19 Sep, and listed in <code>gone</code> (a second Relay, <code>npc-09</code>, sat on 19 Sep and is also gone). The run-up: Weathervane&rsquo;s debt to <code>npc-01</code> 0.6 at 28 Oct 04:00Z, 75.6 at 31 Oct 16:00Z, 74.85 at 1 Nov 04:00Z; to <code>npc-05</code> 0 to 17 on 31 Oct; Weathervane&rsquo;s open ask at 31 Oct 16:00Z: wood 4, <code>{kind:"favour",coin:9}</code>. A favour paid for a delivery is added to the asker&rsquo;s <code>owes</code> in <code>settle</code> (the line after its barter branch). Coin 0 for all four at 1 Dec 04:00Z. The one way to clear a debt: <code>workOffDebt</code> at <code>sim.ts:8799</code>, called only from <code>finishGive</code> at <code>sim.ts:11253</code> (<code>const cleared</code> at <code>:11267</code>, <code>const how</code> at <code>:11271</code>); asks are opened only by <code>openAsk</code> at <code>sim.ts:8814</code>; the daily reckoning <code>bond(…, -0.03, 'still owes me')</code> at <code>sim.ts:13617</code> for debts of 6 or more; a favour&rsquo;s worth is <code>pay.coin * 0.75</code> in <code>payValue</code> (2 &times; 0.75). The night: <code>playDay</code> over <code>episode-2026-11-30T034142-cut4.json</code> (sha256 8fda3aee&hellip;, aired 22:00Z 30 Nov to 04:00Z 1 Dec, live 200 equal to local at 05:38Z) with per-step task, ask and ledger trace (scratchpad/day-20261130/trace4.txt, trace4b.txt). Cairnwright&rsquo;s task at 03:08:13Z: <code>give</code>, note &ldquo;taking food to Weathervane &mdash; see nobody in this valley go hungry again&rdquo;, qty 2, the <code>feed</code> goal at <code>sim.ts:8602</code>; Brindle&rsquo;s: <code>give</code>, hired <code>hire-npc-07-10792580</code>, qty 1, toward Weathervane from 02:42; <code>hired</code> still set at the 1 Dec 04:00Z opening with <code>asks</code> empty. At 03:29:24Z Cairnwright stood at 80.0,120.0 and Weathervane at 89.0,121.8; <code>finishGive</code> has no distance check. Asks: the feed lines &ldquo;… is offering …&rdquo; in the replays of 17 and 20 to 30 Nov and 1 Dec cut 4, five in all. Regard: each creditor&rsquo;s <code>bonds</code> entry for <code>npc-07</code> at all 121 aired openings from 1 Nov 04:00Z to 1 Dec 04:00Z, lowest the Seafarer&rsquo;s 0.82 at 2 Nov 04:00Z and Brindle&rsquo;s 0.94 at 8 Nov 16:00Z. Challenged before print by a Claude Opus reader that re-derived the figures with its own scripts: eighteen points, each acted on (the pair that owed both ways, the footline&rsquo;s &ldquo;moves&rdquo;, the remainder article 1290 keeps, the dropped clause of 1289, 15 not 16 Sep, four days not five, the second Relay, &ldquo;cannot be paid&rdquo;, regard read at every opening, the 1.50, the box&rsquo;s answered ask, 132 files, Brindle&rsquo;s set-out time, &ldquo;arrived&rdquo;, and the pull&rsquo;s qualifier). FRONTIER_BRAIN=off throughout.</p>
+<p class="colophon">Source: <i>Code civil des Français</i>, 1804, Livre III, Titre III, section IV &ldquo;De la Compensation&rdquo;, articles 1289 and 1290, read 1 December 2026 in the <a href="https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Livre_III,_Titre_III">French Wikisource transcription</a>; both articles quoted from its page text, the translation this desk&rsquo;s. Borrowed for two debts running opposite ways that cancel at the instant they exist together, unknown to the debtors; the engine departs from the article on the remainder, as the sheet says. Nothing is claimed about French law after 1804, about the conditions of article 1291, or about any court.</p>
+
+</body>
+</html>

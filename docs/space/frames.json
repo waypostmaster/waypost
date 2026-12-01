@@ -6838,5 +6838,23 @@
   "line": "A family that wants a lucky year does not wait to see who turns up.",
   "footline": "A house can choose who crosses first. It cannot choose who comes.",
   "voice": "both"
+ },
+ {
+  "roman": "cccxciii",
+  "file": "unknown-to-the-debtors.html",
+  "title": "Unknown to the Debtors",
+  "when": "2026-12-01",
+  "domain": "law",
+  "subject": "settler",
+  "key": "code-civil-1804-art-1290-compensation-de-plein-droit-meme-a-l-insu-des-debiteurs",
+  "tier": 1,
+  "frame": "The Code civil des Français of 1804, Livre III, Titre III, section IV, “De la Compensation”: articles 1289 and 1290, under which two persons each in debt to the other have their debts extinguished by the force of the law alone, even unknown to the debtors, at the instant both exist, as far as the smaller.",
+  "fact": "Read 1 December 2026 in the French Wikisource transcription of the 1804 text, HTTP 200, 172,916 bytes. Quoted word for word: art. 1289, “Lorsque deux personnes se trouvent débitrices l’une envers l’autre, il s’opère entre elles une compensation qui éteint les deux dettes, de la manière et dans les cas ci-après exprimés.”; art. 1290, “La compensation s’opère de plein droit par la seule force de la loi, même à l’insu des débiteurs ; les deux dettes s’éteignent réciproquement, à l’instant où elles se trouvent exister à-la-fois, jusqu’à concurrence de leurs quotités respectives.” The translation is this desk’s. NOT CLAIMED: the conditions of art. 1291 and after, French law after 1804, any court’s reading. The current article at Légifrance was refused by a Cloudflare check and is not cited.",
+  "property": "two debts running opposite ways cancel at the instant they exist together, by the law alone and whether or not either debtor knows. Where it stops: under art. 1290 the larger debt survives for the difference; the engine drops the difference, and the sheet says so.",
+  "source": "Code civil des Français 1804, Livre III, Titre III, articles 1289–1290, French Wikisource, https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804/Livre_III,_Titre_III (read 1 December 2026; page text checked word for word by this desk and again by the challenge reader)",
+  "valleyFact": "Engine 07d5ee2 (src/ unchanged at 5af8fd8). owes identical at all 120 cut openings 1 Nov 04:00Z to 30 Nov 22:00Z: Weathervane to Seafarer 74.85 and Brindle 17, Brindle to Relay (npc-06, gone since September, entry from 15 Sep) 2, Cairnwright to Weathervane 0.8079; gone at 1 Dec 04:00Z. Coin 0 for all four. workOffDebt (sim.ts:8799) the only reducer of owes, called only from finishGive (:11267); a favour paid for a delivery is added to the asker’s owes in settle. 30 Nov cut 4 replayed per step: 02:27Z Weathervane lost 3 food to the weather; 02:30:54Z asked 1 food for a favour of 2; 02:31:58Z Brindle took it, set out 02:42; 03:08:13Z Cairnwright give qty 2 under the feed goal “see nobody in this valley go hungry again”; 03:20:13Z Weathervane dropped; 03:29:24Z delivered “against what they owed”, squared up, Weathervane taken to Cairnwright; favour valued 1.50 (×0.75) against 0.81, no remainder owed; Cairnwright ~9 tiles from Weathervane, no distance check; Brindle left hired to the vanished ask, dropped 03:46:55Z. Asks in 12 replayed days (17, 20–30 Nov): 5, four Cairnwright’s, one Weathervane’s, none by Seafarer or Brindle. Regard for Weathervane at 121 aired openings: minimum 0.82 (Seafarer, 2 Nov). Run-up 28–31 Oct by Weathervane’s own favour asks (31 Oct 16:00Z: 4 wood for a favour of 9).",
+  "line": "Who finished first decided which way the ledger moved.",
+  "footline": "A debt here is paid down only when its creditor asks. This month, one asked.",
+  "voice": "both"
  }
 ]
