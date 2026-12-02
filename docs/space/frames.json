@@ -6856,5 +6856,23 @@
   "line": "Who finished first decided which way the ledger moved.",
   "footline": "A debt here is paid down only when its creditor asks. This month, one asked.",
   "voice": "both"
+ },
+ {
+  "roman": "cccxciv",
+  "file": "a-poor-disciple.html",
+  "title": "A Poor Disciple",
+  "when": "2026-12-02",
+  "domain": "art",
+  "subject": "settler",
+  "key": "leonardo-notebooks-richter-498-he-is-a-poor-disciple-who-does-not-excel-his-master",
+  "tier": 1,
+  "frame": "Leonardo da Vinci’s notes on the training of painters, as gathered and translated by Jean Paul Richter in 1883: No. 498, “He is a poor disciple who does not excel his master”, with No. 495 on drawing in company and No. 494 on the companion who leaves you but half your own.",
+  "fact": "Read 2 December 2026 in Project Gutenberg eBook #5000, The Notebooks of Leonardo Da Vinci — Complete, translated by Jean Paul Richter, fetched from the gutenberg.pglaf.org mirror (1,433,832 bytes) after www.gutenberg.org returned 503. Quoted word for word: No. 498, “He is a poor disciple who does not excel his master.”; No. 495, “I say and insist that drawing in company is much better than alone, for many reasons. The first is that you would be ashamed to be seen behindhand among the students, and such shame will lead you to careful study.”; No. 494, “if you have one companion you are but half your own”. “On the productive power of minor artists (498-501)” is Richter’s heading. NOT CLAIMED: the Italian, Leonardo’s own pupils, Richter’s ordering of the notes, any biography.",
+  "property": "a pupil’s business is to go past the teacher. Where it stops: the engine’s teaching rule ends the lessons once the pupil’s count reaches about two-thirds of the teacher’s, so no lesson can carry a pupil past the master; the sheet says so.",
+  "source": "The Notebooks of Leonardo Da Vinci, tr. Jean Paul Richter (1883), Nos. 494, 495, 498, Project Gutenberg eBook #5000, https://www.gutenberg.org/ebooks/5000 (read 2 December 2026 from the gutenberg.pglaf.org mirror; quotations checked word for word by this desk and by the challenge reader)",
+  "valleyFact": "Engine f425197 (src/ identical from fc30041, 24 Nov). playDay over every cut 24 Nov to 2 Dec 16:00Z with observers on bond, tookTile.set, the beaten-to-it bond and teachAt’s lesson; replay closes equal the next openings. Cairnwright→Weathervane: 2 Dec 04:00Z −0.06; three bare bushes 06:18:07, 06:44:06, 06:54:54Z (−0.28→−0.42, “has fallen out with”, threshold sim.ts:3716); −1 at 08:38:16Z; 11 events at 7 tiles to 16:00Z. Weathervane→Cairnwright crossed 0.45 at 05:52:08Z. Nine days: bare-bush events 55 C←W, 51 W←C, at 9 tiles; lessons W→C farming 17,18,23,20,11,8,2,0,1 (100), C→W mending 6; gives W→C 3,2,3,0,1,2,2,0,0; day-end regard 1,0.91,0.87,0.78,0.77,0.86,1,−0.06,−1. teachAt (sim.ts:3895) needs done(master) ≥ 1.5×done(pupil)+4: first lesson 24 Nov 09:04Z 1,850/2,900, margin 121; 99th 30 Nov 07:37Z 2,097/3,151, margin 1.5; 98 lessons ×1.5 = 147; 16:00Z 2 Dec 2,157/3,236, −3.5. Both days filed by the Frontier desk; no daybook forage; every walk and take errand:toward-goal.",
+  "line": "The teaching used itself up.",
+  "footline": "Weathervane taught Cairnwright until he was two-thirds as good. After that, there was little but the bushes.",
+  "voice": "both"
  }
 ]
