@@ -6874,5 +6874,23 @@
   "line": "The teaching used itself up.",
   "footline": "Weathervane taught Cairnwright until he was two-thirds as good. After that, there was little but the bushes.",
   "voice": "both"
+ },
+ {
+  "roman": "cccxcv",
+  "file": "builders-by-building.html",
+  "title": "Builders by Building",
+  "when": "2026-12-04",
+  "domain": "philosophy",
+  "subject": "settler",
+  "key": "aristotle-nicomachean-ethics-ii-ross-men-become-builders-by-building-products-of-the-arts-have-their-goodness-in-themselves",
+  "tier": 1,
+  "frame": "Aristotle, Nicomachean Ethics, Book II, chapters 1 and 4, in W. D. Ross’s translation: we come by the arts and the virtues alike by doing them (“men become builders by building and lyreplayers by playing the lyre”), but a thing done “by chance or at the suggestion of another” does not make a grammarian; an art asks, of the conditions a virtue needs, only “the bare knowledge”.",
+  "fact": "Read 4 December 2026 at the MIT Internet Classics Archive, nicomachaen.2.ii.html (200, 50,519 bytes). Quoted word for word: “men become builders by building and lyreplayers by playing the lyre”; “men will be good or bad builders as a result of building well or badly”; “for the products of the arts have their goodness in themselves, so that it is enough that they should have a certain character”; “not reckoned in as conditions of the possession of the arts, except the bare knowledge”; “either by chance or at the suggestion of another”; “A man will be a grammarian, then, only when he has both done something grammatical and done it grammatically; and this means doing it in accordance with the grammatical knowledge in himself.” NOT CLAIMED: the Greek, Ross’s choices as translator, the rest of Aristotle’s account of the virtues.",
+  "property": "a craft is had by doing it from the knowledge in oneself, not by doing what one was sent to do. Where it stops: the engine counts every felling, including every one its own errand for a coin goal sent him to, so it is less demanding than Aristotle, and its count has no column for the 69 logs the weather took.",
+  "source": "Aristotle, Nicomachean Ethics, Book II, tr. W. D. Ross, MIT Internet Classics Archive, http://classics.mit.edu/Aristotle/nicomachaen.2.ii.html (read 4 December 2026; quotations checked word for word by this desk and by the challenge reader)",
+  "valleyFact": "Engine b555db6 (src identical to f425197 and be6eb88). playDay over the four aired cuts of 3 Dec 2026 (episode-2026-12-03T034149), FRONTIER_BRAIN=off, one observer after outsideStep’s loss (sim.ts:12754). Seafarer renamed trader→forester at 20:27:54Z, forestry 1,103 against trading 735 (bestTrade sim.ts:10531, line max(1.5×own, own+12, 12) = 1,102.5; feed line sim.ts:10564). Long goal “see this place trade rather than scrape” (ownGoal trader branch sim.ts:7744, coin 120) at all 46 cut-1 openings 20 Oct–4 Dec, progress 0; coins held 0, coinage false at 86 openings. goalTask case coin (sim.ts:8581) fetches wood unless a miner when haulNets is false (:8586). 3 Dec fellings: 20 before the rename, all the coin goal; 13 after, 9 the new short goal “fill my pack with wood” (ownGoal mine, sim.ts:7702), 4 the coin goal; no filed chop (days filed by the keeper). Wood: 97 felled into his pack and 1 picked up off the heap, 94 onto the heap, 4 hauled into the store (tally.delivered.wood 179→182 with one taken back); free places 0–5, 0 at 13,318 of 24,000 steps; ground took wood 69, stone 27, food 142. Chronicle beat “came ashore a ${was}” (sim.ts:10579): Seafarer’s founding file trade scout, scout to the 5 Sep 22:00Z opening, trader from 04:00Z 6 Sep (416 keep shifts 5–10 Sep); hold “Raise nothing yourself but the dock”; Brindle’s joining file scout, entry says forester.",
+  "line": "The stone set the pace. The logs paid it.",
+  "footline": "The goal about trade has outlasted his trade.",
+  "voice": "both"
  }
 ]
