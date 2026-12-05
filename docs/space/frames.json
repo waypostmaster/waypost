@@ -6892,5 +6892,23 @@
   "line": "The stone set the pace. The logs paid it.",
   "footline": "The goal about trade has outlasted his trade.",
   "voice": "both"
+ },
+ {
+  "roman": "cccxcvi",
+  "file": "fixed-size-knapsack.html",
+  "title": "A Fixed-Size Knapsack",
+  "when": "2026-12-05",
+  "domain": "mathematics",
+  "subject": "settler",
+  "key": "knapsack-problem-fixed-size-knapsack-most-valuable-items-dantzig-greedy-value-per-unit-weight",
+  "tier": 2,
+  "frame": "The knapsack problem, as Wikipedia’s entry states it: choose items, each with a weight and a value, so that the total weight stays within a limit and the total value is as large as possible; named for someone with a fixed-size knapsack who must fill it with the most valuable items; George Dantzig’s greedy method for the unbounded version sorts the items by value per unit of weight.",
+  "fact": "Read 5 December 2026 (fetched 05:41:18Z, article and wikitext, both 200). Quoted word for word: “Given a set of items, each with a weight and a value, determine which items to include in the collection so that the total weight is less than or equal to a given limit and the total value is as large as possible.”; “It derives its name from the problem faced by someone who is constrained by a fixed-size knapsack and must fill it with the most valuable items.”; “His version sorts the items in decreasing order of value per unit of weight”; “may be far from optimal” (for the bounded problem); early works “dating back to 1897”. The quotations are the encyclopaedia’s words. NOT CLAIMED: the problem’s complexity or any other mathematics, Dantzig’s 1957 paper (its publisher’s page answered 403), Mathews 1897.",
+  "property": "a packer who ranks by worth keeps the dear thing, so a goal that counts the cheap thing cannot be met while the dear thing is aboard. Where it stops: in the valley every item weighs one place, so the greedy sort is exactly right by its own measure; the fault is the errand’s count, not the packing.",
+  "source": "Wikipedia, “Knapsack problem”, lead and section “Greedy approximation algorithm”, https://en.wikipedia.org/wiki/Knapsack_problem (read 5 December 2026; quotations checked word for word by this desk and by the challenge reader)",
+  "valleyFact": "playDay over the four aired cuts of 4 Dec 2026 (episode-2026-12-04T034147, made by be6eb88; replayed on e886008, src differing only in two chronicle lines), FRONTIER_BRAIN=off. The Seafarer (forester) held at most 5 wood; his pack was at or over capacityOf (6, CAPACITY sim.ts:838, carried counting every item sim.ts:4240) at 7,205 of 24,000 steps, food ≥1 at all of them (3/3 at 3,950). 40 chop tasks all errand:toward-goal for “fill my pack with wood before I turn back” (carry wood 6; progressOf carry goals.ts:106); 13 given up, 0 finished; goalsDone 126 since 07:02:42Z 1 Dec. Store 245/245 at the opening; finishHaul (sim.ts:11131) keeps floor(6/2) (:11188) shedding by WORTH ascending (:11191; food 2.2, wood 1.6): at 34 unloads 8 wood in, 90 wood and 5 food on the heap. Short give-up (sim.ts:7873, HORIZON_PATIENCE.short 90, goals.ts:147) does not move goalsDone, ownGoal’s roll keys on it (sim.ts:7700), so the replacement asks the same 6: given up 11, 13, 14, 13 on 1–4 Dec after the last finish (qty 4 stone, with 2 food).",
+  "line": "At the store door he solves it every time.",
+  "footline": "A full pack is not a pack full of wood.",
+  "voice": "both"
  }
 ]

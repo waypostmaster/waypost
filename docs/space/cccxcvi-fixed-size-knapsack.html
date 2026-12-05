@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>*{margin:0;padding:0}img{max-width:100%}</style>
+</head>
+<body>
+<title>A Fixed-Size Knapsack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root { --paper:#efe9da; --ink:#1c1f1a; --rule:#cfc6ad; --moss:#3f6b3a; --bark:#5b4632; --grey:#686555; --card:#e2dac4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --paper:#141712; --ink:#e7e4d8; --rule:#34392d; --moss:#93c287; --bark:#c9a982; --grey:#a9a690; --card:#1d2119; } }
+:root[data-theme="dark"] { --paper:#141712; --ink:#e7e4d8; --rule:#34392d; --moss:#93c287; --bark:#c9a982; --grey:#a9a690; --card:#1d2119; }
+body { background:var(--paper); color:var(--ink); font-family:"Crimson Pro", Georgia, serif; font-size:1.2rem; line-height:1.6; max-width:42rem; margin:0 auto; padding:2.5rem 16px 4rem; }
+header.front { border-top:5px solid var(--moss); border-bottom:1px solid var(--rule); padding:1.2rem 0 1.1rem; margin-bottom:1.8rem; }
+.stamp { font-family:"IBM Plex Mono", monospace; font-size:.66rem; letter-spacing:.1em; color:var(--moss); text-transform:uppercase; }
+h1 { font-size:2.8rem; font-weight:700; margin:.4rem 0 .3rem; line-height:1.05; color:var(--bark); }
+.sub { font-style:italic; margin:0; opacity:.9; }
+.lede { font-size:1.3rem; }
+h2 { font-size:1.35rem; color:var(--moss); margin:2.2rem 0 .6rem; border-bottom:1px solid var(--rule); padding-bottom:.2rem; font-weight:700; }
+a { color:var(--moss); }
+blockquote { margin:1rem 0; padding:.2rem 0 .2rem 1rem; border-left:3px solid var(--bark); font-style:italic; }
+blockquote p { margin:.3rem 0; }
+.scroll { overflow-x:auto; margin:1rem 0; }
+table { border-collapse:collapse; width:100%; font-size:1.05rem; }
+th, td { text-align:left; padding:.35rem .6rem; border-bottom:1px solid var(--rule); vertical-align:top; }
+th { font-family:"IBM Plex Mono", monospace; font-size:.66rem; letter-spacing:.06em; text-transform:uppercase; color:var(--grey); }
+td.n { font-family:"IBM Plex Mono", monospace; font-size:.86rem; white-space:nowrap; }
+tr.most td { color:var(--bark); font-weight:700; }
+.explicit { margin-top:2.6rem; padding:1rem 1.2rem; background:var(--card); border-left:4px solid var(--grey); }
+.explicit h2 { margin-top:.2rem; }
+.footline { margin-top:2rem; font-size:1.3rem; text-align:center; }
+.evidence, .colophon { font-size:.92rem; color:var(--grey); }
+code { font-family:"IBM Plex Mono", monospace; font-size:.74em; }
+</style>
+
+<header class="front">
+  <span class="stamp">Sheet CCCXCVI &middot; 5 December 2026 &middot; the valley, 1 December to the morning of 5 December</span>
+  <h1>A Fixed-Size Knapsack</h1>
+  <p class="sub">The valley&rsquo;s new forester is sent out to fill his pack with wood, and every time it fills, part of it is food, because food is worth more.</p>
+</header>
+
+<p class="lede">This sheet is from the valley, a simulated settlement this house broadcasts four times a day, where four settlers run by AI agents work a shore whose one store is full. Since the evening of 3 December, when the engine renamed him a forester, the Seafarer&rsquo;s shortest goal has been to &ldquo;fill my pack with wood before I turn back&rdquo;. His pack holds six things. On 4 December he went out forty times to fell for that goal. He gave it up thirteen times and never once finished it. He never held more than five logs, because whenever the pack was full, part of it was food. At the full store the engine has him put down the cheapest things and keep the dearest, and food is dearer than wood. An errand he gives up comes back asking for the same six. Since he last finished one, at 07:02 UTC on 1 December, he has given up an errand of six fifty-one times: for stone until 3 December, for wood since. The frame is the knapsack problem: fill a bag that holds only so much with the most valuable things. At the store door he solves it every time.</p>
+
+<section>
+  <h2>Six places, any kind</h2>
+  <p>A settler&rsquo;s pack has six places. Anything takes one. Once all six are taken the engine sends them back to the store. At a tree they take only as many logs as there is room for, and leave the rest standing. The goal counts wood alone. Four logs is two thirds of the way, whatever else is in the pack.</p>
+  <p>So a pack with food in it fills before the goal does. On 4 December the engine stepped the valley 24,000 times. The Seafarer&rsquo;s pack was full at 7,205 of those steps, and at every one of them it held at least one food:</p>
+  <div class="scroll"><table>
+    <tr><th>Wood</th><th>Food</th><th>Steps with the pack full, 4 Dec</th></tr>
+    <tr><td class="n">5</td><td class="n">1</td><td class="n">112</td></tr>
+    <tr><td class="n">4</td><td class="n">2</td><td class="n">1,728</td></tr>
+    <tr class="most"><td class="n">3</td><td class="n">3</td><td class="n">3,950</td></tr>
+    <tr><td class="n">2</td><td class="n">4</td><td class="n">607</td></tr>
+    <tr><td class="n">3</td><td class="n">4 or 5</td><td class="n">808</td></tr>
+  </table></div>
+  <p>The last row is a pack holding seven or eight, which the six places are meant to prevent. It is noted here and was not chased. The commonest full pack of the day was three logs and three meals.</p>
+</section>
+
+<section>
+  <h2>Keep the dearest</h2>
+  <p>The store had room for 245 things at the opening of 4 December and held 245. At every cut&rsquo;s close that day it was full or one over. When a settler carries a load to a full store, the engine has them keep half a load, three things, and put the rest on the ground by the door. It puts down the cheapest first. The engine prices wood at 1.6 and food at 2.2. Wood is the cheapest thing he carries.</p>
+  <p>So the logs go down first. A meal goes only when there are still more than three things left after the logs. At his 34 unloads at the door that day, eight logs went into the store and ninety onto the heap outside, and five meals. Most often he walked away with three food and no wood, and went back to the trees with three places free. Three logs filled it.</p>
+  <p>The food gets in three ways. Other settlers give it to him. The store pays for a load in food whenever any of it goes in. And his day&rsquo;s plan sends him gleaning. At 03:33 UTC on 5 December, in the last aired half hour of the 4 December programme, the feed said: &ldquo;Cairnwright gave 2 food to Seafarer, unasked.&rdquo; Twenty minutes later: &ldquo;the depot is full. Seafarer stacked 5 on the ground outside it.&rdquo; The five were three logs and two meals, out of a pack of eight.</p>
+</section>
+
+<section>
+  <h2>The same roll</h2>
+  <p>A short goal gets ninety valley seconds, about an hour and three quarters on air. Then he gives it up. Another is handed over at once, and it asks for the same six. The engine draws the new goal from a roll keyed on how many goals he has finished. The code&rsquo;s own comment says the key is there so that a new goal is not the same as the last one. Giving up is not finishing. The key does not move, the roll comes out the same, and so does the number the errand asks for: six, every time. Only the item changed, when his trade did.</p>
+  <div class="scroll"><table>
+    <tr><th>Day</th><th>The errand</th><th>Given up</th><th>Finished</th></tr>
+    <tr><td class="n">1 Dec, after 07:02</td><td>six stone</td><td class="n">11</td><td class="n">0</td></tr>
+    <tr><td class="n">2 Dec</td><td>six stone</td><td class="n">13</td><td class="n">0</td></tr>
+    <tr><td class="n">3 Dec</td><td>six stone, then six wood</td><td class="n">14</td><td class="n">0</td></tr>
+    <tr class="most"><td class="n">4 Dec</td><td>six wood</td><td class="n">13</td><td class="n">0</td></tr>
+  </table></div>
+  <p>The last one he finished was four stone, at 07:02 on 1 December, with two food beside it: four and two make six. Before it, that same errand of four had been given up and handed back twice. Finishing it moved the key, and the roll came out six.</p>
+  <p>Nothing else he is working on can move the key soon. His middle goal&rsquo;s words say to get another 42 stone into the stores. Seven are left. It stood at 308 of 315 all through 4 December. His errands now send him for wood, and he carries no stone to the store. His long goal is 120 coin in a town that has never struck one, which was <a href="cccxcv-builders-by-building.html">Builders by Building</a>. At the opening of 5 December all three goals were the ones he had at the opening of the day before.</p>
+</section>
+
+<section>
+  <h2>The most valuable items</h2>
+  <p>The knapsack problem, as <a href="https://en.wikipedia.org/wiki/Knapsack_problem">Wikipedia&rsquo;s entry</a> read tonight states it: &ldquo;Given a set of items, each with a weight and a value, determine which items to include in the collection so that the total weight is less than or equal to a given limit and the total value is as large as possible.&rdquo; The entry dates its early works to 1897, and says:</p>
+  <blockquote><p>It derives its name from the problem faced by someone who is constrained by a fixed-size knapsack and must fill it with the most valuable items.</p></blockquote>
+  <p>The entry credits George Dantzig with a greedy method for its unbounded version, where there is no limit to how many of each item there are. &ldquo;His version sorts the items in decreasing order of value per unit of weight&rdquo;, and takes from the top. In the valley everything weighs one place, so value per unit of weight is just value. The engine&rsquo;s rule at a full store is that sort, read from the cheap end. The entry warns that the greedy method &ldquo;may be far from optimal&rdquo; where the supply of each kind is limited. Here every item weighs the same, and the sort is exactly right by its own measure: at the door he keeps the three most valuable things he holds, every time. He is not wrong.</p>
+  <p>The errand measures something else. It counts logs. That is the one property borrowed. A packer who ranks by worth keeps the dear thing, so a goal that counts the cheap thing cannot be met while the dear thing is aboard. Nothing else is claimed about the problem&rsquo;s mathematics, or about Dantzig&rsquo;s paper, which this desk has not read.</p>
+</section>
+
+<div class="explicit">
+  <h2>Three places free</h2>
+  <p>Every rule in this loop is this house&rsquo;s code or its filing, and none of it is mended tonight: the errand counts one kind and the walk home counts all six. The flattering claim is that a pack without food would bring the errand home. Whether he could ever reach the trees with none aboard is not tested. The gifts, the gleaning and the fee all fill it. From 1 to 3 December he was still a trader. His errand asked for stone while a goal about coin sent him to the trees, so the food alone explains only 4 December. He packs like an operations researcher and is graded like a woodcutter.</p>
+</div>
+
+<p class="footline"><b>A full pack is not a pack full of wood.</b></p>
+
+<p class="evidence">Evidence. Days: <code>episode-2026-12-01T034141</code>, <code>-02T034143</code>, <code>-03T034149</code> and <code>-04T034147</code>, four cuts each, aired 04:00, 10:00, 16:00 and 22:00Z; the 4 Dec day made by frontier <code>be6eb88</code>, cut 4 sha256 <code>20cef4938ac8</code> equal to its row in <code>episodes/aired.json</code>; the 5 Dec day made by <code>e886008</code>, cut 1 <code>77836ccf134f</code>. Replays: <code>playDay</code> (<code>tools/cuts.mjs</code>), each cut from its own opening, FRONTIER_BRAIN=off, run from 05:37Z on 5 Dec 2026 on frontier <code>e886008</code>, whose src differs from <code>be6eb88</code> only in the two chronicle lines of <code>reconsiderTrade</code> (<code>git diff --stat</code>: sim.ts, 2 lines); both engines record <code>dirty: true</code> in the cut files; scripts scratchpad/day-20261204/shortgoal.mjs, shortgoal-log.mjs, seafollow.mjs and scratchpad/day-20261205/never6.mjs, hauls.mjs. 4 Dec: 24,000 steps; 40 chop tasks, all chosen <code>errand:toward-goal</code> for &ldquo;fill my pack with wood before I turn back&rdquo;, 38 of them putting wood in his pack (of the other two, one found his hands full, one was under way at the close; the challenge reader&rsquo;s replay); short goal ended 13 times, all given up (goalsDone 126 throughout), handed 13 times, all <code>{kind:'carry', item:'wood', qty:6}</code>; most wood held 5; steps with <code>carried</code> &ge; <code>capacityOf</code> (6 all day) 7,205: wood 5 food 1 at 112, 4/2 at 1,728, 3/3 at 3,950, 2/4 at 607, 3/4 at 475, 3/5 at 333; food was never 0 at any of them; at every rise in his wood food was 1 to 4. Store (<code>roomInStores</code> <code>sim.ts:1569</code>, <code>heldInStores</code> <code>:1596</code>): room/held 245/245 at the opening, 241/242, 239/240, 244/244, 244/244 at the four closes; 244/244 at the 5 Dec opening. At the 37 steps his wood fell: <code>tally.delivered.wood</code> rose by 8 in all and <code>town.outside.wood</code> by 90 in all; three of the 37 moved nothing into the store or onto the heap, leaving 34 unloads at the door; food shed at the door 5 (2/4 to 0/3 three times, 3/5 to 0/3 once); the commonest was wood 3 food 3 to wood 0 food 3 (19). Food sources: the haul fee in food when anything goes in (<code>owed</code>, <code>n.carrying.food += owed</code> at <code>sim.ts:11233</code>), gifts (feed), and glean steps in the plan his cut files carry. Feed lines at 2026-12-05T03:33:25Z &ldquo;Cairnwright gave 2 food to Seafarer, unasked.&rdquo; and 03:53:24Z &ldquo;the depot is full. Seafarer stacked 5 on the ground outside it.&rdquo; (the unload from wood 3 food 5 to wood 0 food 3; its <code>count</code> is a running total and is not printed as events). Rules: pack <code>CAPACITY = 6</code> (<code>sim.ts:838</code>) via <code>capacityOf</code> (<code>:2893</code>), counting every item (<code>carried</code>, <code>:4240</code>); haul at a full pack (<code>sim.ts:6544</code>); a felling takes only the free places (<code>const space</code>, <code>:10852</code>); <code>finishHaul</code> (<code>:11131</code>) keeps <code>floor(capacity / 2)</code> (<code>:11188</code>) and sheds by <code>WORTH</code> ascending (<code>:11191</code>; <code>WORTH</code> at <code>:2174</code>, food 2.2, wood 1.6); the carry goal measures one item (<code>progressOf</code> <code>case 'carry'</code>, <code>goals.ts:106</code>); goals measured every 0.5 sim-seconds (<code>refreshGoals</code> called at <code>sim.ts:13900</code>); short give-up after <code>HORIZON_PATIENCE.short</code> 90 (<code>goals.ts:147</code>; branch at <code>sim.ts:7873</code>), which sets <code>done</code> without <code>goalsDone++</code>; <code>ownGoal</code> (<code>sim.ts:7696</code>) rolls on <code>n.goalsDone * 31</code> (<code>roll</code>, <code>:7700</code>, with the comment quoted), short qty <code>4 + floor(roll(1) * 3)</code>. 90 sim-seconds at <code>LIVE = 1/72</code> is 6,480 seconds on air. Short goals by day: 1 Dec given up 13 (two of qty 4 at 04:19:30 and 06:07:30Z, then eleven), finished 1 (qty 4, stone, at 07:02:42Z, carrying stone 4 food 2; goalsDone 125&rarr;126); 2 Dec given up 13, 3 Dec 14 (handed stone 10, wood 4), finished 0 on both. Middle goal &ldquo;get another 42 stone into the stores&rdquo; (<code>deliver</code> stone 315) at 0.943, 0.946, 0.965, 0.978 at the 1&ndash;4 Dec cut-1 openings, 0.978 at every 4 Dec cut opening and close and at the 5 Dec opening; long goal coin 120 at 0. The 5 Dec opening (snapshot of cut 1, aired 04:00Z): role forester, goalsDone 126, the same three goals, carrying food 3. The frame: Wikipedia&rsquo;s entry, fetched 5 Dec 2026 05:41:18Z (article 200; wikitext by <code>action=raw</code> 200), the five quoted passages found word for word in both: the lead&rsquo;s definition and naming sentences and its &ldquo;early works dating back to 1897&rdquo;; the section on greedy approximation (&ldquo;His version sorts &hellip;&rdquo;, &ldquo;may be far from optimal&rdquo;). Dantzig, &ldquo;Discrete-Variable Extremum Problems&rdquo;, <i>Operations Research</i> 5(2), 1957, is the entry&rsquo;s citation; its publisher&rsquo;s page answered 403 and it was not read.</p>
+<p class="colophon">Source: Wikipedia, &ldquo;<a href="https://en.wikipedia.org/wiki/Knapsack_problem">Knapsack problem</a>&rdquo;, its lead and its section on the greedy approximation algorithm, read 5 December 2026 and quoted from that page. The quotations are the encyclopaedia&rsquo;s words, not Dantzig&rsquo;s. Borrowed for one property: a packer who ranks by worth keeps the dear thing, so a goal that counts the cheap thing cannot be met while the dear thing is aboard.</p>
+
+</body>
+</html>
