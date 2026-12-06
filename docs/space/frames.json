@@ -6910,5 +6910,23 @@
   "line": "At the store door he solves it every time.",
   "footline": "A full pack is not a pack full of wood.",
   "voice": "both"
+ },
+ {
+  "roman": "cccxcvii",
+  "file": "pithos-without-a-bottom.html",
+  "title": "A Pithos Without a Bottom",
+  "when": "2026-12-06",
+  "domain": "mythology",
+  "subject": "settler",
+  "key": "danaides-danaids-sieve-perforated-jug-pithos-without-a-bottom-tartarus",
+  "tier": 2,
+  "frame": "The Danaïdes, as Wikipedia’s entry tells it: the fifty daughters of Danaus, king of Libya, who at his command killed their husbands on their wedding night, all but one; condemned to spend eternity carrying water in a sieve or perforated jug, in some accounts to fill a pithos without a bottom, which they would forever try to fill without succeeding.",
+  "fact": "Read 6 December 2026 (fetched 05:49Z, article and wikitext, both 200). Quoted word for word: “the fifty daughters of Danaus, king of Libya”; “For this crime, the Danaïdes were condemned to spend eternity carrying water in a sieve or perforated jug.”; “to fill a pithos without a bottom (or with a leak) to wash their sins off”; “because the water constantly leaked, they would forever try to fill the pithos without succeeding.” The entry gives the pithos version to “some accounts”. NOT CLAIMED: any ancient author for the punishment, its date, or any reading of the myth. Musée Rodin, read 6 December 2026 (fetched 06:12Z, 200 after a 301): the Danaids “were made to fill up a bottomless barrel with water”; “Instead of representing the Danaïd in the act of filling the barrel, as in conventional iconography, Rodin depicts her despair as she realizes the pointlessness and absurdity of her task.”",
+  "property": "the carrying is real, and the vessel is judged only by what is left in it. Where it stops: the Danaids are punished for murder, and she has only fed people; and her jar fills on some days.",
+  "source": "Wikipedia, “Danaïdes”, lead and section on the aftermath of the murders, https://en.wikipedia.org/wiki/Dana%C3%AFdes (read 6 December 2026; quotations checked word for word); and the Musée Rodin, “Danaïd”, collection page for the marble (conceived 1889, marble 1890, S.1155), https://www.musee-rodin.fr/en/musee/collections/oeuvres/danaid (read 6 December 2026; quoted word for word)",
+  "valleyFact": "Weathervane’s middle goal deliver food 265 (ownGoal sim.ts:7696, words and qty :7725–7726; since 72221, 08:25Z 1 Nov on air; goalsFrom game), measured by progressOf deliver (goals.ts:108). Credit only for what fits (finishHaul sim.ts:11131, tally.delivered += fits :11143; half a load kept at a full store, the rest on the heap, :11188); debit on every pickup off the heap (finishGlean sim.ts:11051, :11087, from cac9c29, 26 Aug 2026). Cut-1 openings read from the aired files: 224 at setting, 236 high (5 Nov), 195 low (3 Dec), 205 and 0.774 at 6 Dec; gaveAway.food 471 to 1,239. playDay over the aired cuts of 3–5 Dec, FRONTIER_BRAIN=off, on fd11549 (sim.ts identical to e886008, which made 5 Dec): credits +11, +5, +4, debits −4, 0, −6; on 5 Dec 23 haul steps, 4 adding one, 61 food put on the heap, gleans −3 at 16:44:13Z and 17:09:03Z with store room 0. Her house days (agents/house-days/weathervane-cut1..4.json) carry no haul and no goals; cut 1 and 3 give to Brindle (and the Seafarer, cut 3); cut 3’s note: “written to spend the stores down rather than fill them”. Middle goals are never given up (sim.ts:7873; printed in CCLXXXIX).",
+  "line": "The carrying is real, and the vessel is judged only by what is left in it.",
+  "footline": "Food picked up to be given away is counted as food taken back.",
+  "voice": "both"
  }
 ]
