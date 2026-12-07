@@ -6928,5 +6928,23 @@
   "line": "The carrying is real, and the vessel is judged only by what is left in it.",
   "footline": "Food picked up to be given away is counted as food taken back.",
   "voice": "both"
+ },
+ {
+  "roman": "cccxcviii",
+  "file": "the-young-cuckoo.html",
+  "title": "The Young Cuckoo",
+  "when": "2026-12-07",
+  "domain": "natural history",
+  "subject": "settler",
+  "key": "common-cuckoo-brood-parasite-chick-ejects-host-eggs-darwin-origin-1859-foster-brothers",
+  "tier": 2,
+  "frame": "The common cuckoo, as Wikipedia’s entry tells it: a brood parasite that lays its eggs in the nests of other birds, whose hatched chick pushes the host eggs out of the nest and is fed by the host parents; and Darwin, in the first edition of On the Origin of Species, choosing the cuckoo’s instinct as one of three cases and naming the young cuckoo ejecting its foster-brothers.",
+  "fact": "Wikipedia, read 7 December 2026 (article fetched 05:50Z, 200; wikitext 05:47Z, 200). Quoted word for word: “It is a brood parasite, which means it lays eggs in the nests of other bird species, particularly of dunnocks, meadow pipits, and reed warblers.”; “Hatched cuckoo chicks push host eggs out of the nest.”; “The chick will roll the other eggs out of the nest by pushing them with its back over the edge.”; chicks “persuade their host parents to feed them by making a rapid begging call that sounds ‘remarkably like a whole brood of host chicks’.” Darwin, On the Origin of Species, 1859, first edition, chapter VII, Project Gutenberg #1228, read 7 December 2026: “the instinct which leads the cuckoo to lay her eggs in other birds’ nests”; “the young cuckoo ejecting its foster-brothers”; “not as specially endowed or created instincts, but as small consequences of one general law”. NOT CLAIMED: any figure for how often hosts are parasitised, or any reading of the bird beyond these sentences.",
+  "property": "something put into a nest by another hand, which the nest goes on feeding, until the nest holds little else. Where it stops: the ore pushes nothing out (stone leaves by being used, and ore takes its place by staying), and ore is no parasite; in a valley with a furnace it would be iron.",
+  "source": "Wikipedia, “Common cuckoo”, lead and section on brood parasitism, https://en.wikipedia.org/wiki/Common_cuckoo (read 7 December 2026; quotations checked word for word); and Charles Darwin, On the Origin of Species, first edition (1859), chapter VII, Project Gutenberg eBook #1228, https://www.gutenberg.org/ebooks/1228 (read 7 December 2026; quoted word for word)",
+  "valleyFact": "Store ore 175 of 224 held at the 7 Dec opening (episode-2026-12-07T034151 cut 1), never lower than the opening before at any of 377 aired cut openings from 4 Sep (scratchpad/day-20261207/oreallcuts.mjs); delivered ore Cairnwright (npc-08, ashore 18 Sep cut 4) 148, Weathervane 19, Seafarer 4, Brindle 4. Spent only by finishSmelt (sim.ts:11903/:11909), finishMint (:12100/:12104, needs coinage) and BUILD_COST.sawmill (:1362); unlocked ever: camp, house, claim, boat, depot, dock, hall. oreHasSomewhereToGo (sim.ts:5747, 1f0c445, 26 Aug) called only in ownChoice (:7289). A filed mine (applyStep case mine :9677, seam :9679) is turned to rock only by gatherFor (:5823) when stock.ore >= BENCH_WANTS 14 and the store is full (:5841-5842, 8d26970, 27 Aug); 4-6 Dec, ten mine tasks: free 2-3 gave ore six times, free 0 or -1 gave stone four times (minefree.mjs). House days agents/house-days/cairnwright-cut1..4.json, notes of 22 Sep (cuts 2-4: mine added ahead of each cairn because a cairn wants a stone to hand) and 9 Oct (cut 1). Stone goals: Brindle qty 35 since 3 Nov, at 1; Seafarer qty 315 since 25 Nov, at 308 from 4 Dec. Heap stone 167.",
+  "line": "Something put into a nest by another hand, which the nest goes on feeding, until the nest holds little else.",
+  "footline": "Every ore that has gone into this store is still in it.",
+  "voice": "both"
  }
 ]
