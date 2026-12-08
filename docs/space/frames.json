@@ -6946,5 +6946,23 @@
   "line": "Something put into a nest by another hand, which the nest goes on feeding, until the nest holds little else.",
   "footline": "Every ore that has gone into this store is still in it.",
   "voice": "both"
+ },
+ {
+  "roman": "cccxcix",
+  "file": "nor-any-drop.html",
+  "title": "Nor Any Drop to Drink",
+  "when": "2026-12-08",
+  "domain": "literature",
+  "subject": "settler",
+  "key": "coleridge-rime-of-the-ancient-mariner-water-water-every-where-nor-any-drop-to-drink-becalmed",
+  "tier": 1,
+  "frame": "The becalmed ship in Samuel Taylor Coleridge’s The Rime of the Ancient Mariner, in seven parts: the crew lying idle on a sea they cannot drink, in Part the Second.",
+  "fact": "Project Gutenberg eBook #151, read 8 December 2026 (pg151.txt fetched 15:39Z, 200, 44,253 B, headed “IN SEVEN PARTS”). Quoted word for word from Part the Second: “As idle as a painted ship / Upon a painted ocean.”; “Water, water, every where, / And all the boards did shrink; / Water, water, every where, / Nor any drop to drink.” From Part the Third: “Four times fifty living men”, who dropped down “one by one”. NOT CLAIMED: the year of this text or of the poem’s first printing, or any reading of the poem beyond these lines.",
+  "property": "a thing lying all round, in plain sight, that is not supply. Where it stops: the Mariner’s sea was salt and no rule could have made it drink, while the heap is sound stone that one filed line would put in the settler’s hand; and the poem’s two hundred dead are not borrowed for a cairn that stayed at 43 stones.",
+  "source": "Samuel Taylor Coleridge, The Rime of the Ancient Mariner, in seven parts, Project Gutenberg eBook #151, https://www.gutenberg.org/ebooks/151 (read 8 December 2026; quoted word for word)",
+  "valleyFact": "Aired cuts 1 and 2 of 8 Dec (episode-2026-12-08T034141), playDay on 93e4fad, to 15:30Z: towns[0].stock.stone 0 and outside.stone 128 at every step; Cairnwright’s filed cairn step refused twice, feed “a cairn is a stone, and there is not one to hand” at 07:57:57Z and 13:33:46Z (applyStep case cairn, sim.ts:9971, test at :9976: pack then store). Before each: a repair (house 04:48:46Z, hall 10:38:06Z, each paid a log), a mine step taken up with 3 and 10 places free that went to the seam, 1 ore each; 2 ore into the store at 13:33:43Z (182 to 184, tally.delivered.ore 149 to 151). The store’s last stone went on the cairn at 89,113 at 02:24:00Z 8 Dec (7 Dec cut 4), the hone refused one step later. town.cairn at cut-1 openings 218 (24 Nov) to 266 (6 Dec), +4 a day, store stone 60 to 6; 267, 269 at 7 and 8 Dec. finishHaul (sim.ts:11131) sweeps the heap in ITEMS order, wood before stone; a glean step exists (case glean, sim.ts:9711) and no house day of his uses it.",
+  "line": "The heap outside the depot is a third place. The rule does not look there.",
+  "footline": "A heap is not a store until somebody counts it.",
+  "voice": "both"
  }
 ]
