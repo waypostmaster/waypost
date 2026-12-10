@@ -6964,5 +6964,23 @@
   "line": "The heap outside the depot is a third place. The rule does not look there.",
   "footline": "A heap is not a store until somebody counts it.",
   "voice": "both"
+ },
+ {
+  "roman": "cd",
+  "file": "benefit-of-the-box.html",
+  "title": "The Benefit of the Box",
+  "when": "2026-12-10",
+  "domain": "mutual aid",
+  "subject": "settler",
+  "key": "tideswell-humane-friendly-indefatigable-union-society-1764-rule-8-master-and-wardens-shall-visit-the-sick-forfeit-sixpence-benefit-of-the-box",
+  "tier": 1,
+  "frame": "Rule 8 of the Humane, Friendly, Indefatigable, Union Society, held at Tideswell in Derbyshire, established 4 January 1764: the master, wardens and assistants must visit a sick member for as long as he receives the benefit of the box, or forfeit sixpence each for every neglect.",
+  "fact": "Internet Archive item rulesorderstobeo00chap, full text fetched 10 December 2026 22:12Z (200, 179,517 B). Read there: the title, “established the fourth day of January, 1764”; rule 7, a first-class member “shall be relieved from the fund of this society with eight shillings a week for twelve weeks”; rule 8, quoted in the sheet word for word but for scanning faults, with its exclusion of a member who “does any work for which he receives any wages, benefit, or reward” while relieved from the box; signatures at “Devonshire Arms Inn, Edensor, 28th Dec, 1811”. The same text dates the justices’ certificate “14th Jan., 1811”, so one of the two years is misprinted. NOT CLAIMED: the printer or year of this edition, the 1764 wording of the rule, that sick visiting was standard among such societies, or any member’s trade.",
+  "property": "the visit belongs to whoever is paying for the lying-up. Where it stops: Tideswell’s visitors came to report on a man the fund was paying, and the valley’s sitting mends and nobody is paid; and the real want of a sick member on eight shillings a week is not borrowed for a simulated settler with ten meals in his sack.",
+  "source": "Rules and orders to be observed and kept by the members of the Humane, Friendly, Indefatigable, Union Society, held at Tideswell, in the County of Derby, established the fourth day of January, 1764, Internet Archive, https://archive.org/details/rulesorderstobeo00chap (read 10 December 2026; quoted from its full text)",
+  "valleyFact": "playDay over the four aired cuts of 9 Dec (episode-2026-12-09T034146) and aired cuts 1-3 of 10 Dec (episode-2026-12-10T034219), every step, FRONTIER_BRAIN=off, src as e7cedea. Seafarer hurt 12:10:37Z 9 Dec at an own-choice chop (plan length 0), harm 0.441 (maybeHurt, sim.ts:1883), max 0.521, tended 0 throughout, laidUp false at 08:37:04Z 10 Dec: 20 h 26 min. Mean happiness laid up 0.855 (20,441 steps), well before the fall 0.832 (8,176), up and mending 0.854 (13,383). hurtStep (sim.ts:1964) charges 0.3 a valley day untended; the pull toward settled (stepSim, sim.ts:13898, 5% about 364 times a valley day) bounds what a steady 0.3 can show at 0.016. Four unasked gifts of 2 food (Weathervane three, Cairnwright one) and a swap; such gifts also come on working hours. agents/house-days/seafarer-cut1..4.json hold no wish; Brindle, Cairnwright and Weathervane have wishes in the aired daybooks. Rehearsal, never aired: 9 Dec cut 2 with care added to towns[0].boons, Brindle sat with him 12:31:58Z (finishCare, sim.ts:12219, harm 0.4446 to 0.3446), up at once; eight drops at the full store to 16:00Z, store wood +6 food -5, heap wood +13 food +11; mean happiness 0.802 from the sitting to 16:00Z against 0.846 aired lying; at 16:00Z harm 0.085 against 0.479.",
+  "line": "So the finding is that the cost does not register. It is not that he liked it.",
+  "footline": "Whoever pays for the bed sends the visitor.",
+  "voice": "both"
  }
 ]
