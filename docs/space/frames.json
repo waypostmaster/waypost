@@ -7000,5 +7000,23 @@
   "line": "So the missing stone cost him 17 trees’ worth of edge, and the heap would still have paid for his new axe when the sharpened one wore out.",
   "footline": "What opens only to the broken does nothing for the blunt.",
   "voice": "valley"
+ },
+ {
+  "roman": "cdii",
+  "file": "shumei.html",
+  "title": "Shūmei",
+  "when": "2026-12-12",
+  "domain": "theatre",
+  "subject": "engine",
+  "key": "japan-arts-council-invitation-to-kabuki-shumei-myoseki-showpiece-roles-inherited-along-with-these-names",
+  "tier": 2,
+  "frame": "Shūmei, the kabuki practice of taking over an inherited stage name (myōseki), as the Japan Arts Council's Invitation to Kabuki describes it.",
+  "fact": "Japan Arts Council, Invitation to Kabuki, 'Expressions of the Actors', section 'Stage names, Stage family names and Crests' (page copyright 2019), fetched 12 December 2026, HTTP 200, and checked word for word by a second reader: 'The majority of actor stage names have been passed down over generations. Such names are known as myoseki (stage names), and performing techniques, showpiece roles are inherited along with these names.' 'The process of acquiring a stage names is known as shumei (taking over a professional name), and the official presentations of the steps involved are major milestones in Kabuki performance schemes.' The page's example: the name Ichikawa Danjuro passed down through the names Ichikawa Shinnosuke and Ichikawa Ebizo. The page does not describe the stage announcement (kojo), and the sheet claims nothing about it.",
+  "property": "a new holder of a name inherits the roles already owed, and is judged on playing them. Where it stops: nothing about the ceremony, the acting families or the stage is claimed.",
+  "source": "Japan Arts Council, Invitation to Kabuki, 'Expressions of the Actors': https://www2.ntj.jac.go.jp/unesco/kabuki/en/character-actor/actor1.html - read 12 December 2026",
+  "valleyFact": "NOT THE VALLEY: the cloud. frontiervalley.cloud read 2026-12-12 07:23:06Z-07:25:16Z, GET only: release 3bafb31a2febe2cd3a20bad30a97df3b2d8dc9c0 (PR #20, merged 05:29:55Z); rules 112,781 B, 100 keys, 179 commands incl. load-hold, unload-hold, mount-instrument, cargoHolds, watchtowers; me as Scout: 62 wishes (settler-scoped), Harfoot 26, all implemented; 342564348ba65fb8 horology proposed 2026-11-01T11:59:28Z, 0f58acd84cbe1600 watchtowers 12:10:52Z, 7c9637aea6c3e3d8 cargo holds 2026-11-20T11:06:32Z, all implemented 2026-12-12 05:34:28-05:34:31Z, reference 3bafb31a; dormantPeople 82, Harfoot in neither list; home region history 6,850 lines, last 2026-12-03T10:02:11Z, Harfoot arriving.",
+  "line": "A new holder inherits a list of parts already owed, and is judged on playing them.",
+  "footline": "A name is handed down with the parts still owed.",
+  "voice": "both"
  }
 ]
