@@ -7018,5 +7018,23 @@
   "line": "A new holder inherits a list of parts already owed, and is judged on playing them.",
   "footline": "A name is handed down with the parts still owed.",
   "voice": "both"
+ },
+ {
+  "roman": "cdiii",
+  "file": "haddon-matrix.html",
+  "title": "Haddon’s Matrix",
+  "when": "2026-12-13",
+  "domain": "public health",
+  "subject": "settler",
+  "key": "haddon-matrix-1970-phase-by-factor-equipment-in-pre-event-and-event-rows-haddon-1980-injury-energy-exchanges-falling-trees",
+  "tier": 1,
+  "frame": "The Haddon Matrix, developed by William Haddon in 1970 (as the encyclopaedia states): factors of the person, the agent or vehicle and the environment, set against the phases before, during and after an injury; and Haddon's 1980 paper in Public Health Reports, whose abstract proposes defining injury as bodily damage produced by energy exchanges and names falling trees among its causes.",
+  "fact": "Wikipedia, \"Haddon Matrix\", raw wikitext fetched 13 December 2026 16:0xZ (4,275 B): \"The Haddon Matrix is the most commonly used paradigm in the injury prevention field.\"; \"Developed by William Haddon in 1970, the matrix looks at factors related to personal attributes, vector or agent attributes and environmental attributes; before, during and after an injury or death.\"; its typical table, column \"Vehicles and Equipment Factors\": Pre-crash \"Road Worthiness\", \"Braking\"; Crash \"Crash-protective design\"; Post-Crash \"Ease of access\", \"Fire risk\". Europe PMC REST record for PMC1422748 (PMID 7422807), fetched 13 December 2026: Haddon W Jr, \"Advances in the epidemiology of injuries as a basis for public policy.\", Public Health Rep 95(5):411-421, 1980; abstract: \"the term injury should probably be defined so as to encompass those kinds of damage to the body that are produced by energy exchanges\"; \"at least some of the causes of injuries (for example, wild animals or falling trees) are more identifiable and proximate than the causes of diseases\". NOT READ: the paper's full text (PMC served a CAPTCHA page; europepmc.org's article page answered 403), Haddon's 1970 or 1972 papers. NOT CLAIMED: anything about Haddon's life, that Haddon himself drew this exact table, or any road statistic.",
+  "property": "one factor stands in more than one phase: equipment's condition sits in the row before the event (likelier) and in the row of the event (worse). In the valley a worn edge multiplies the chance a felling goes wrong by 1.5 (printed in An Ax to Grind) and multiplies the roughness of the hurt by 1.5 (bare hands counting again in how bad a hurt is was printed in A Hole in the Bucket, 5 Nov; this sheet measures the worn edge's share, 7 h 54 min of bed). Where it stops: Haddon's factors were found in the world; the valley's were written into it, with a comment saying so, so the middle row is a design, not a discovery; nothing borrows the weight of road deaths.",
+  "source": "Wikipedia, \"Haddon Matrix\", https://en.wikipedia.org/wiki/Haddon_Matrix (read 13 December 2026 in its raw text, https://en.wikipedia.org/w/index.php?title=Haddon_Matrix&action=raw); W. Haddon Jr., \"Advances in the epidemiology of injuries as a basis for public policy\", Public Health Reports 95(5), 1980, 411-421, abstract read in Europe PMC's record, https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID:PMC1422748&format=json&resultType=core",
+  "valleyFact": "playDay over the four aired cuts of 12 Dec (episode-2026-12-12T034147) and aired 13 Dec cut 1 and cut 2 to 15:41:45.6Z (episode-2026-12-13T034159), src unchanged since ca746d4: the Seafarer (npc-01) hurt at 12 Dec cut 2 step 3174, 13:10:26.4Z, maybeHurt (src/sim.ts:1883), tools factor 1.5 worn (:1889), rough (:1908) 1.19012 worn vs 0.79341 sharp, harm (:1909) 0.4860 vs 0.3773 on the same draw, hurt either way (risk draw 0.002309); untended (tended 0), peak 0.5660 at 21:10:22.8Z, under LAID_UP 0.35 (src/sim.ts:183) at 13 Dec cut 2 step 2880, 12:52:48.0Z, 23.706 h; rehearsal from step 3173 with a sharp edge: up 04:58:37.2Z, 15.803 h; difference 7.903 h, and 7.905 h by hand from hurtStep (src/sim.ts:1964, :1973, :1978-1979); axe worn at 07:03:39.6Z; regrind gate (src/sim.ts:6619-6621) shut only for stone for 6,114 steps, pack 0, store 0, heap 143.",
+  "line": "At that minute, sharp or worn, the limb would have come down; the worn edge kept him down nearly eight hours longer.",
+  "footline": "Sharp or worn, the same limb; worn, the longer bed.",
+  "voice": "valley"
  }
 ]
