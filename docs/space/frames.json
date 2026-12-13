@@ -7036,5 +7036,23 @@
   "line": "At that minute, sharp or worn, the limb would have come down; the worn edge kept him down nearly eight hours longer.",
   "footline": "Sharp or worn, the same limb; worn, the longer bed.",
   "voice": "valley"
+ },
+ {
+  "roman": "cdiv",
+  "file": "occasionally-absent.html",
+  "title": "Occasionally Absent",
+  "when": "2026-12-13",
+  "domain": "demography",
+  "subject": "house",
+  "key": "us-census-1790-section-5-occasionally-absent-usual-place-of-abode",
+  "tier": 1,
+  "frame": "The rule for locating a temporarily absent person in section 5 of the United States enumeration act of 1 March 1790. The title comes from that provision. A Just and Perfect Enumeration (CCIX) used the common inquiries and the public posting of the returns in the same act, not the assignment of an absent person to a residence.",
+  "fact": "Wikisource transcription, United States Statutes at Large, volume 1, First Congress, second session, chapter II, section 5, last clause, read 13 December 2026 at 20:52 UTC. “occasionally absent at the time of the enumeration, as belonging to that place in which he usually resides”.",
+  "property": "An entry belongs in the count at its usual home even if the counter encounters it elsewhere. The likeness ends at the number of homes. One correction can belong with several original claims.",
+  "source": "https://en.wikisource.org/wiki/United_States_Statutes_at_Large/Volume_1/1st_Congress/2nd_Session/Chapter_2 (An Act providing for the enumeration of the Inhabitants of the United States, 1 March 1790, section 5, Wikisource transcription read 13 December 2026.)",
+  "valleyFact": "NOT A VALLEY FACT. A house count at Frontier 83edbfc, through CDIII. The index search of found plus followed in ad/sheets.json selects 115 of 417 cards, including six unnumbered documents. Beside I identifies six numbered targets, I, II, IV, V, X and CCXXI. Only CCXXI matches. The Beside I card itself matches on a prepublication change elsewhere. The notice is absent from the first sheet’s links. Verified independently in 25 agents/VOTES*.md files that Anselm put wish-120 first on seven of 201 ballots and ranked it lower once. He cast none in the four winning elections. Round 36 carried it in the first, when Sula and Oren voted.",
+  "line": "The count finds only one of the six numbered sheets that the correction names.",
+  "footline": "Send the correction home to the sentence that sent the farmer to vote.",
+  "voice": "record"
  }
 ]
