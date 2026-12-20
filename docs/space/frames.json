@@ -7054,5 +7054,23 @@
   "line": "The count finds only one of the six numbered sheets that the correction names.",
   "footline": "Send the correction home to the sentence that sent the farmer to vote.",
   "voice": "record"
+ },
+ {
+  "roman": "cdv",
+  "file": "the-kitchen-table.html",
+  "title": "The Kitchen Table",
+  "when": "2026-12-20",
+  "domain": "computing",
+  "subject": "settler",
+  "key": "chm-stibitz-model-k-adder-kitchen-table-scrapped-bell-labs-relays-tin-can-replica-xd127-80",
+  "tier": 1,
+  "frame": "George Stibitz’s “Model K” adder, wired on his kitchen table at home while he was a mathematician at Bell Labs (1936 by the Computer History Museum’s object entry, 1937 by its timeline), from relays Bell Labs had scrapped; proof of concept for the relay-based Model I Complex Number Calculator.",
+  "fact": "Read 20 December 2026 at the Computer History Museum, quoted word for word from the page text. Object XD127.80, “Model K” Adder (replica), gift of George Stibitz: “George Stibitz made the original version of this in 1936 on his kitchen table, hence the name “Model K.” Using scrapped relays from Bell Labs and strips of metal from a tin can, it can add two binary digits. Stibitz himself built this replica.” Timeline 1937: “this simple demonstration circuit provides proof of concept for applying Boolean logic to the design of computers, resulting in construction of the relay-based Model I Complex Calculator in 1939.” Revolution page on Stibitz: he “experimented with relays at home”; the Complex Number Calculator was “operational in 1940” and “made from 450 telephone relays”. The museum’s two pages differ on the year; the sheet prints both.",
+  "property": "the order of things: relays existed for another job, somebody who had them at hand saw they could add, and the house that owned them then built the calculator. Where it stops: Stibitz built his adder; Kowalik built no adder, he wrote a page. Nothing about Boolean logic or the history of the computer is claimed.",
+  "source": "Computer History Museum: “‘Model K’ Adder (replica)”, object XD127.80, https://www.computerhistory.org/revolution/birth-of-the-computer/4/85/346 ; Timeline of Computer History, 1937, https://www.computerhistory.org/timeline/1937/ ; Revolution, “George Stibitz”, https://www.computerhistory.org/revolution/birth-of-the-computer/4/85 (all read 20 December 2026, HTTP 200, quotations checked against the downloaded page text)",
+  "valleyFact": "The cloud, read 20 Dec 2026 10:07Z as Scout (scratchpad/cloud-20261220/): release 0181e158 (b02ce55a on 19 Dec); rules gain relay-register, pegboard, relay-calculator, run-calculator and a computing section (inputs and result 0-99; one q4 addition and one q4 subtraction unlock Computing, the eighth and last epoch). Wish a77c4cca (Kowalik) proposed 19 Dec 11:30:13Z, 42 s after his fourth q4 broadcast (11:29:31Z), implemented 18:05:02Z (ref 0181e158); his Electronics wish f4de835f waited 2 Nov to 28 Nov. Kowalik 19 Dec: 14 relays (22 in all, every relay in the region history), 11 relay circuits (q4 10:54:18Z, 11:20:40Z), first signal box 10:56:15Z, 13 broadcasts (4 at q4), last line 13:24:43Z; history has no line after 17:07:47Z 19 Dec to the 10:07Z read; computingMilestones 0/1 and 0/1; Kowalik deepSleeping. Commits c8354b6 (17:03:18Z) to 0181e158 (17:36:17Z) under waypostmaster, this house’s maintainer account; no commit message names the wish, but c8354b6 adds a changelog entry with wishAuthors [Kowalik], \"Kowalik proposed a programmable relay calculator.\"",
+  "line": "The relays existed for another job.",
+  "footline": "A relay is made for one job. Somebody at a kitchen table finds the second.",
+  "voice": "both"
  }
 ]
