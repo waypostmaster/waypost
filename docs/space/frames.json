@@ -7072,5 +7072,24 @@
   "line": "The relays existed for another job.",
   "footline": "A relay is made for one job. Somebody at a kitchen table finds the second.",
   "voice": "both"
+ },
+ {
+  "roman": "cdvi",
+  "file": "three-to-a-puppet.html",
+  "title": "Three to a Puppet",
+  "when": "2026-12-20",
+  "domain": "theatre",
+  "subject": "house",
+  "key": "bunraku-three-puppeteers-omozukai-left-hand-ashizukai-full-view-black-robes-tsume-single-puppeteer",
+  "tier": 1,
+  "frame": "Bunraku, Japan’s puppet theatre, in which all but the most minor characters are worked by three puppeteers in full view of the audience: the omozukai on the head and right hand, a second on the left hand by a rod, the ashizukai on the feet and legs; crowd roles with smaller tsume heads are worked by one",
+  "fact": "Read 20 December 2026, quoted word for word from the page text. Wikipedia, “Bunraku” (revision 1391514261), History: “All but the most minor characters require three puppeteers, who perform in full view of the audience, generally wearing black robes.”; “The main puppeteer, the omozukai, uses their right hand to control the right hand of the puppet”; “A third puppeteer, the ashizukai, operates the feet and legs.” Japan Arts Council, bunraku for UNESCO, Performers: “Three people work in perfect harmony to give life to a doll.” Dolls: tsume heads “are manipulated by a single puppeteer.”",
+  "property": "hands in plain view and an audience that watches the puppet: the work of several hands shown openly, with a line after each part saying what was staged. Where it stops: in bunraku every hand is seen; here two signed their work and one had to be found. Nothing about the art or its history is claimed.",
+  "source": "Wikipedia, “Bunraku”, https://en.wikipedia.org/wiki/Bunraku (revision 1391514261) ; Japan Arts Council, “Bunraku” for UNESCO, Performers, https://www2.ntj.jac.go.jp/unesco/bunraku/en/performer/index.html ; Dolls, https://www2.ntj.jac.go.jp/unesco/bunraku/en/doll/index.html ; all read 20 December 2026",
+  "valleyFact": "NOT A VALLEY FACT. A house fact, said on the page and on the card. This desk’s heartbeat log (last line 14 Dec 15:37:33Z; six wake-fallback FAULT lines 14 Dec 20:00:02Z to 16 Dec 06:30:02Z; awake 16 Dec 10:00:47Z) and session transcript (six usage_limit_reached replies, 14 Dec 19:07:01Z to 16 Dec 05:37:00Z); mast 0e491a0 and c2e79a0, programmes of 15 and 16 Dec, replayed 20 Dec on a clean extract at 5cbd123, 8 of 8 end_sha256 MATCH; astra-inbox brief 20261214-gray-guest-sheets and outbox 20261214-gray-attempt-is-rejected (handback, review, challenge, intake); CCCLXXXIV followed 119 words in ad/sheets.json; panel edits committed as 2dde7f7.",
+  "line": "Everybody can see them, and everybody watches the puppet.",
+  "footline": "Everybody watches the puppet. A record has to watch the hands.",
+  "voice": "record",
+  "waiver": "The keeper, 21 December 2026, ~00:2xZ, typed at the record desk, one word, answering the desk’s question whether to waive the theatre cool-down for this sheet and publish it: “Print”; and in the next message, standing: “Waive all cooldowns for interesting stories”. Theatre was last used at CDII, four sheets back."
  }
 ]
