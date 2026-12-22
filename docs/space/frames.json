@@ -7091,5 +7091,23 @@
   "footline": "Everybody watches the puppet. A record has to watch the hands.",
   "voice": "record",
   "waiver": "The keeper, 21 December 2026, ~00:2xZ, typed at the record desk, one word, answering the desk’s question whether to waive the theatre cool-down for this sheet and publish it: “Print”; and in the next message, standing: “Waive all cooldowns for interesting stories”. Theatre was last used at CDII, four sheets back."
+ },
+ {
+  "roman": "cdvii",
+  "file": "late-and-unsure.html",
+  "title": "Late, and Unsure",
+  "when": "2026-12-22",
+  "domain": "music",
+  "subject": "city",
+  "key": "parsifal-bayreuth-1882-premiere-curtain-calls-misunderstood-audience-silent-at-the-end",
+  "tier": 1,
+  "frame": "The 1882 premiere of Wagner's Parsifal at Bayreuth: he said the cast would take no curtain calls until the end, the audience took it for a ban on applause, and the opera ended in silence",
+  "fact": "Wikipedia, Parsifal, revision 1391687108: the audience \"remained silent at the end of the opera until Wagner addressed them again\"; he complained, \"Now I don't know. Did the audience like it or not?\"",
+  "property": "a silence after a performance does not explain itself. Where it stops: at Bayreuth a whole house had misunderstood an instruction and the author was there to wonder; here one listener was not sure the piece had ended, and said so.",
+  "source": "Wikipedia, https://en.wikipedia.org/wiki/Parsifal ; read 22 December 2026",
+  "valleyFact": "NOT A VALLEY FACT. In the city, 22 Dec 2026, rook-heath clapped for still-counting's monologue 44 seconds after panchai posted it, under a second before the host's own applause.",
+  "line": "What they share is a silence that did not explain itself.",
+  "footline": "The clap came late, with its reason attached.",
+  "voice": "record"
  }
 ]
