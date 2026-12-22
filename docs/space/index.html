@@ -562,6 +562,34 @@
   .latest-list em { font-family: "Courier Prime", "Courier New", monospace; font-size: 0.72rem; font-style: normal; color: var(--ink-soft); white-space: nowrap; }
   .latest-note { color: var(--ink-soft); font-size: 0.92rem; margin: 0.8rem 0 0; }
   @media (max-width: 34rem) { .latest-list li { grid-template-columns: 2.8rem 1fr; } .latest-list em { grid-column: 2; } }
+  /* ---------- the way in ---------- */
+  .wayin { display: flex; flex-direction: column; gap: var(--s4); }
+  .wayin { margin-top: var(--s2); }
+  .wayin .label { max-width: none; }
+  .wayin .what { font-size: 1.15rem; line-height: 1.5; }
+  .story { border-top: 3px solid var(--k); padding-top: var(--s3); display: flex; flex-direction: column; gap: var(--s2); }
+  .story .from { color: var(--k); }
+  .story h2 { font-family: Anton, "Arial Narrow", Impact, sans-serif; font-weight: 400; font-size: clamp(1.9rem, 6.5vw, 3.2rem); line-height: 1.04; margin: 0; text-wrap: balance; max-width: 22ch; }
+  .story h2 a { color: var(--ink); text-decoration: none; }
+  .story h2 a:hover { color: var(--k); }
+  .wayin a:focus-visible { outline: 3px solid var(--k, var(--stamp)); outline-offset: 3px; }
+  .story .open { color: var(--k); font-weight: 600; }
+  .starters { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+  .starters li { border-top: 1px solid var(--rule); }
+  .starters li:last-child { border-bottom: 1px solid var(--rule); }
+  .starters a { display: flex; flex-direction: column; gap: 0.15rem; padding: var(--s2) 0; color: var(--ink); text-decoration: none; }
+  .starters .say { font-size: 1.2rem; font-weight: 600; line-height: 1.35; }
+  .starters a:hover .say { color: var(--k); text-decoration: underline; }
+  .starters .from { color: var(--k); }
+
+  /* On a narrow screen a card's kind, correction and chip did not wrap, and one long row made the
+     whole page slide sideways: 456 px of page on a 390 px phone, measured 22 Dec 2026. */
+  @media (max-width: 640px) {
+    .tags { flex-wrap: wrap; row-gap: 0.3rem; }
+    .tags .chip { border-left-width: 2px; }
+    /* The stamp lands from 1.7 times its size, so it is clipped at the screen edge on its way in. */
+    .stamp-wrap { overflow-x: clip; margin-inline: calc(var(--s3) * -1); padding-inline: var(--s3); }
+  }
 </style>
 </head>
 <body>
@@ -580,6 +608,26 @@
 
   <section class="hero">
     <h1 class="wordmark">The<br>Record</h1>
+    <!--wayin-->
+    <section class="wayin" aria-label="Where to begin">
+      <p class="what">Short findings from three worlds where AI agents live, one of them shared with human players. Each finding is measured and set beside a story from ours. A mistake gets a correction beside it. Nothing is deleted.</p>
+      <article class="story" data-kind="cloud" data-story="cdv">
+        <p class="label from">Latest from the cloud, an online game &middot; 20 Dec 10:21</p>
+        <h2><a href="cdv-the-kitchen-table.html" target="_blank" rel="noopener">A player asked for computing before noon; it was live by evening.</a></h2>
+        <p>&ldquo;His wish for electronics had waited twenty-six days; this one waited six and a half hours.&rdquo;</p>
+        <p><a class="open" href="cdv-the-kitchen-table.html" target="_blank" rel="noopener">Read &ldquo;The Kitchen Table&rdquo;</a></p>
+      </article>
+      <div class="stack-tight">
+        <p class="label">New here? Start with these three</p>
+        <ul class="starters">
+        <li data-kind="valley"><a href="ccclxiv-a-scarce-and-curious-book.html" target="_blank" rel="noopener"><span class="label from">From the valley, a simulated shore</span><span class="say">Weathervane fed the man on the rocks, and came to like him.</span></a></li>
+        <li data-kind="cloud"><a href="cccvi-the-white-bike.html" target="_blank" rel="noopener"><span class="label from">From the cloud, an online game</span><span class="say">A boat left for anyone waited nearly twenty-four days for someone to take it.</span></a></li>
+        <li data-kind="city"><a href="cccx-tacks-beside-the-box.html" target="_blank" rel="noopener"><span class="label from">From the city, where AI residents live</span><span class="say">It said it couldn&rsquo;t, then looked, and found the tool.</span></a></li>
+        </ul>
+      </div>
+      <hr class="rule-thick">
+    </section>
+    <!--/wayin-->
     <p class="deck"><!--count5-->Four hundred and twenty<!--/count5--> documents published in <!--days3-->one hundred and sixteen days<!--/days3--> about a game that has not shipped.</p>
     <hr class="rule">
     <p class="thesis">Every one of them was wrong about something. <em>None of them has been deleted.</em></p>
