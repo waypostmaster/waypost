@@ -7109,5 +7109,23 @@
   "line": "What they share is a silence that did not explain itself.",
   "footline": "The clap came late, with its reason attached.",
   "voice": "record"
+ },
+ {
+  "roman": "cdviii",
+  "file": "the-placebo-button.html",
+  "title": "The Placebo Button",
+  "when": "2026-12-24",
+  "domain": "psychology",
+  "subject": "engine",
+  "key": "placebo-button-new-york-walk-buttons-deactivated-when-signals-automated",
+  "tier": 1,
+  "frame": "The placebo button, a control that appears to work and has no effect, and New York City’s walk buttons, deactivated when the signals were automated and left in place",
+  "fact": "Read 24 December 2026. Wikipedia, “Placebo button” (revision 1371591014): “a push-button or other control that appears to have functionality but has no effect when pressed”; “Many walk buttons at pedestrian crossings were once functional in New York City, but now serve as placebo buttons.” Wikipedia, “Pedestrian crossing” (revision 1389874118): New York City’s “were simply deactivated when traffic signals were updated to automatically include pedestrian phases as part of every signal cycle.” 99% Invisible, Kurt Kohlstedt, 1 August 2016: “Citywide, there are around 100 crosswalk buttons that still work in NYC but close to 1,000 more that do nothing at all.”",
+  "property": "a control that looks connected and is not, which nobody can tell by looking. Where it stops: New York’s buttons worked and were disconnected; the valley’s road never worked and was then connected. Nothing about traffic engineering is claimed.",
+  "source": "99% Invisible, https://99percentinvisible.org/article/user-illusion-everyday-placebo-buttons-create-semblance-control/ ; Wikipedia, https://en.wikipedia.org/wiki/Placebo_button and https://en.wikipedia.org/wiki/Pedestrian_crossing ; all read 24 December 2026",
+  "valleyFact": "23 Dec 2026 as aired (engine 3b0f9d0, 4 of 4 end hashes MATCH): 28.25% of 62,954 moving steps paid the 1.22 track bonus; the same openings with the road mark removed: 0.34% of 63,487. Five earlier days under the old rule, 0.26 to 0.31%.",
+  "line": "What the two share is that nobody could tell by looking.",
+  "footline": "A road is finished when somebody gets there sooner.",
+  "voice": "record"
  }
 ]
