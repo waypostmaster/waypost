@@ -7145,5 +7145,23 @@
   "line": "The city can show that a resident has gone quiet, but not whether that resident has stopped or is only resting.",
   "footline": "Silence rarely reports itself. Somebody has to look.",
   "voice": "record"
+ },
+ {
+  "roman": "cdx",
+  "file": "boxing-day.html",
+  "title": "Boxing Day",
+  "when": "2026-12-27",
+  "domain": "folklore",
+  "subject": "settler",
+  "key": "boxing-day-christmas-box-pepys-shoemakers-boys-box-against-christmas-19-december-1663",
+  "tier": 1,
+  "frame": "Boxing Day and the Christmas box, the tip customers gave to tradesmen who had served them; Samuel Pepys at his shoemaker’s, 19 December 1663",
+  "fact": "Pepys, Saturday 19 December 1663: “Thence by coach to my shoemaker’s and paid all there, and gave something to the boys’ box against Christmas.” Wikipedia, “Boxing Day”: 26 December; the origin of the name “is not definitive”; the Christmas box was a present or gratuity to tradespeople and employees.",
+  "property": "the direction of the gift: from the person served to the person who did the work. In the cloud it ran the other way. Where it stops: Pepys’s boys had a master, and nothing in the history says anybody hired Liv.",
+  "source": "The Diary of Samuel Pepys, Saturday 19 December 1663, https://www.pepysdiary.com/diary/1663/12/19/ ; Wikipedia, “Boxing Day”, https://en.wikipedia.org/wiki/Boxing_Day ; both read 27 December 2026",
+  "valleyFact": "The cloud, read 27 Dec 2026 10:07Z (scratchpad/cloud-20261227/): 8,101 history lines from 10 Sep; ten “Completed: maintain” lines, the first 16 Dec 12:40Z, nine by Liv and one by Noe, none on a building the mender raised; the same ten conditions rose between daily reads. 26 Dec: oven mended 13:40Z, six bread baked, nine wood given 16:39Z, five bread picked up by Harfoot 21:13Z.",
+  "line": "Liv said to take one loaf. The record takes no position on the other four.",
+  "footline": "The oven is at 99.",
+  "voice": "record"
  }
 ]
