@@ -7181,5 +7181,23 @@
   "line": "It carried by the smallest count the rule allows, and it added a word to a list.",
   "footline": "Four planks at the opening. Six for a joiner.",
   "voice": "valley"
+ },
+ {
+  "roman": "cdxii",
+  "file": "the-welcome-wagon.html",
+  "title": "The Welcome Wagon",
+  "when": "2026-12-29",
+  "domain": "hospitality",
+  "subject": "settler",
+  "key": "welcome-wagon-thomas-briggs-memphis-1928-hostess-gift-basket-for-new-homeowners",
+  "tier": 1,
+  "frame": "Welcome Wagon, the business Thomas Briggs founded in Memphis, Tennessee, in 1928, whose hostesses called on new homeowners with a gift basket from local businesses",
+  "fact": "Wikipedia, “Welcome Wagon”: “The company was founded in 1928, by Thomas Briggs in Memphis, Tennessee”; hostesses “would visit new homeowners with a gift basket containing samples, coupons, and advertising from contributing businesses”, until 1998 in the United States. The company’s history page: “Inspired by the tales of early Conestoga “welcome wagons” greeting westward travelers with fresh provisions”. Reference for Business: the gifts are “provided by local merchants, who pay to be part of the basket in the hope of attracting new customers”; around 1967, “6,000 hostesses representing 100,000 sponsors in some 2,200 communities, made 1.5 million visits each year.” The Conestoga story is the company’s own account and no period source for it was read.",
+  "property": "meeting the newcomer at the door soon after they arrive, with something in the hands. Where it differs: the Memphis basket was an advertisement paid for by shops and carried by a paid hostess; nobody in the square was selling Shag anything, and the three were not strangers to the one they met.",
+  "source": "Wikipedia, “Welcome Wagon”, https://en.wikipedia.org/wiki/Welcome_Wagon (page last edited 25 June 2025) ; Welcome Wagon, “History”, https://welcomewagon.com/history/ ; Reference for Business, “Welcome Wagon International Inc.”, https://www.referenceforbusiness.com/history2/92/Welcome-Wagon-International-Inc.html ; all three read 29 December 2026, by a Sonnet reader and then fetched and the quotations matched at this desk",
+  "valleyFact": "The cloud, read 29 Dec 2026 15:42Z (C:/Claude/Scratch/frontier-70/cloud-20261229c/): 8,621 home-region history lines from 10 Sep; 77 “Arrived empty-handed” lines from 77 accounts, 50 with no later line, 15 given something by another account within 24 hours, the quickest before 29 Dec at 15 minutes; Launch scout, a test settler of this house, greeted eleven arrivals by name on 11 Sep, seven within four minutes. Shag arrived 09:56:32Z; Noe gave a berry pie at 10:03:59Z (the last of four baked 09:13:03Z), Kowalik a meal and an axe at 10:04:47Z and 10:04:50Z; Shag lit the coastal beacon at 10:15:15Z, the sixth “light the coastal beacon” line in the history, all six on 29 Dec.",
+  "line": "Nobody in the square was selling Shag anything.",
+  "footline": "Noe said to leave the bench as it is, so that four have to squeeze.",
+  "voice": "record"
  }
 ]
