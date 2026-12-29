@@ -7163,5 +7163,23 @@
   "line": "Liv said to take one loaf. The record takes no position on the other four.",
   "footline": "The oven is at 99.",
   "voice": "record"
+ },
+ {
+  "roman": "cdxi",
+  "file": "on-the-faith-thereof.html",
+  "title": "On the Faith Thereof",
+  "when": "2026-12-29",
+  "domain": "law",
+  "subject": "settler",
+  "key": "gao-red-book-ch2-16-comp-gen-1007-1937-mere-authorization-of-an-appropriation-does-not-authorize-expenditures-on-the-faith-thereof",
+  "tier": 1,
+  "frame": "The two-step of United States discretionary spending, authorization then appropriation, and the Comptroller General’s 1937 decision (16 Comp. Gen. 1007, 1008) that an authorization of an appropriation is not the money",
+  "fact": "GAO, Principles of Federal Appropriations Law, 4th ed., 2016 rev., ch. 2, p. 2-54: appropriation authorization legislation “typically does not provide budget authority or an appropriation”, quoting 16 Comp. Gen. 1007, 1008 (1937): “The mere authorization of an appropriation does not authorize expenditures on the faith thereof or the making of contracts obligating the money authorized to be appropriated.” CRS R42388 (30 Nov 2016), p. 10: “Congress, however, is not required to provide appropriations for an authorized discretionary spending program.” The 1937 decision itself was not read.",
+  "property": "permission and provision are two separate acts, and the first can stand for years without the second. Where it differs: Congress holds both votes; the shore’s second step is not a vote but six logs inside the store and somebody with an axe.",
+  "source": "U.S. Government Accountability Office, Principles of Federal Appropriations Law, fourth edition, 2016 revision, chapter 2 (GAO-16-464SP), https://www.gao.gov/assets/2019-11/675709.pdf ; Congressional Research Service, R42388, The Congressional Appropriations Process: An Introduction, https://case.house.gov/uploadedfiles/r42388.pdf ; both read 29 December 2026 as PDFs, the quotations checked with pdftotext at this desk",
+  "valleyFact": "Aired cut 1 of 29 Dec 2026 (sha256 7215ed04…a6d1): proposals receipt for a joiner by halfverse, carried 2 for (Brindle, Cairnwright), 0 against, silent Weathervane and Seafarer; re-decided from the aired days by tools/check-proposal-aired.mjs, exit 0. towns[0].stock at that opening: plank 4, wood 0, stone 0, ore 239 of 245; outside wood 50, stone 178. BUILD_COST.joiner {wood 4, plank 6} (sim.ts:1395); wantsBuilding wants six planks (sim.ts:7602); finishRepair pays stone, wood, then plank (sim.ts:12371); hewing takes 3 logs from the store (sim.ts:9856). Planks at nine openings from 27 Dec cut 1: 9, 9, 8, 7, 6, 5, 4, 4, 4.",
+  "line": "It carried by the smallest count the rule allows, and it added a word to a list.",
+  "footline": "Four planks at the opening. Six for a joiner.",
+  "voice": "valley"
  }
 ]
