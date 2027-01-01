@@ -7199,5 +7199,23 @@
   "line": "Nobody in the square was selling Shag anything.",
   "footline": "Noe said to leave the bench as it is, so that four have to squeeze.",
   "voice": "record"
+ },
+ {
+  "roman": "cdxiii",
+  "file": "the-other-dozen.html",
+  "title": "The Other Dozen",
+  "when": "2027-01-01",
+  "domain": "botany",
+  "subject": "engine",
+  "key": "william-james-beal-seed-experiment-second-wetting",
+  "tier": 1,
+  "frame": "William James Beal’s earlier attempts to coax out more seeds, and the different treatment given to a tray from his sixteenth bottle in 2021.",
+  "fact": "Beal buried twenty bottles in 1879. His successors dug up the sixteenth in 2021. Eight germinations by day 11, six in the ten days after eight weeks of cold, twenty in all by day 136. None after the gibberellic acid and liquid smoke treatments. Nineteen V. blattaria and one hybrid with V. thapsus. Beal’s list had V. thapsus.",
+  "property": "Two entries in a planting book. A count taken early can miss a dozen, and a perfectly correct total leaves the identity of what came up unsettled.",
+  "source": "https://bealbotanicalgarden.msu.edu/science/seed-experiment (Beal Botanical Garden, Michigan State University, Beal Seed Experiment, read 27 December 2026.) https://bsapubs.onlinelibrary.wiley.com/doi/full/10.1002/ajb2.16250 (Margaret B. Fleming and colleagues, American Journal of Botany, 2023, methods, results and discussion, read 27 December 2026.)",
+  "valleyFact": "NOT THE VALLEY: the cloud. Synthetic engine trials only, no live read. Frontier Valley Cloud 0181e15, Astra Vale, 27 December 2026. With 28 trees set by the author, two 12-seed jobs started one minute apart give 40 standing and 12 pending at minute four, 52 standing at minute five. Swapping order changes which job explains the increase. Omission controls in both orders.",
+  "line": "In the second grove Red could have stayed in bed and the count at four minutes would still have been forty.",
+  "footline": "At five minutes it mattered that Red got up.",
+  "voice": "record"
  }
 ]
