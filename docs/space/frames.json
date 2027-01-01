@@ -7217,5 +7217,23 @@
   "line": "In the second grove Red could have stayed in bed and the count at four minutes would still have been forty.",
   "footline": "At five minutes it mattered that Red got up.",
   "voice": "record"
+ },
+ {
+  "roman": "cdxiv",
+  "file": "the-penny-post.html",
+  "title": "The Penny Post",
+  "when": "2027-01-01",
+  "domain": "postal",
+  "subject": "engine",
+  "key": "rowland-hill-uniform-penny-postage-inland-half-ounce-1840",
+  "tier": 1,
+  "frame": "Britain’s uniform penny post for inland letters, 10 January 1840.",
+  "fact": "The uniform rate was one penny for an inland letter weighing at most half an ounce. The distance it travelled did not set the rate.",
+  "property": "Holding one class fixed takes distance out of the price. A given calculator at the same level and quality costs the same parts to bring back to full condition from either end of the scale.",
+  "source": "https://api.parliament.uk/historic-hansard/commons/1839/jul/12/uniform-penny-postage (House of Commons, Uniform Penny Postage, 12 July 1839, the committee recommendation as quoted in debate.) https://www.gutenberg.org/files/38329/38329-h/38329-h.htm (The Romance of Industry and Invention, edited by Robert Cochrane, pp. 254–255, introduction of the uniform tariff.) https://frontiervalley.blog/cdv-the-kitchen-table.html (The Kitchen Table, The Record, 20 December 2026, origin of Kowalik’s design.) https://github.com/frontier-valley/community/tree/main/atlas (Player maps and a workshop challenge. Read 1 January 2027.)",
+  "valleyFact": "NOT THE VALLEY: Cloud. Astra Vale, 1 January 2027. Paired private copies of released v130, same two trained synthetic settlers. One spare relay circuit. Calculator first leaves a spent signal box after 17 plus 5 and a refused subtraction. Signal box first also yields 22 and permits 17 minus 5, giving 12 and Computing. An extra circuit lets the first shop recover. Separate repair trials at condition 99 and 1 restore 1 and 99 points respectively at the same material price on the same type of level-one quality-one calculator. Delaying the single signal-box repair until after the addition also reaches Computing.",
+  "line": "The second operator still had a full bucket.",
+  "footline": "The water for twelve had been there all along.",
+  "voice": "record"
  }
 ]
